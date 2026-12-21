@@ -1,0 +1,2817 @@
+{
+  "vulns": [
+    {
+      "id": "GHSA-355v-2rjx-fpx7",
+      "aliases": [
+        "CVE-2024-9277",
+        "PYSEC-2026-1521"
+      ],
+      "modified": "2026-07-07T17:56:44.156608684Z",
+      "published": "2024-09-27T12:31:40Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "last_affected": "1.0.18"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-3645-fxcv-hqr4",
+      "aliases": [
+        "CVE-2026-27966",
+        "PYSEC-2026-376"
+      ],
+      "modified": "2026-10-27T17:45:03.935789835Z",
+      "published": "2026-02-27T15:47:29Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "last_affected": "1.8.0rc2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-4f6c-2vvp-gw82",
+      "aliases": [
+        "CVE-2026-105741",
+        "PYSEC-2026-4229"
+      ],
+      "modified": "2026-10-15T14:56:06.869692666Z",
+      "published": "2026-10-07T16:18:23Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "1.5.0"
+                },
+                {
+                  "fixed": "1.10.3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-4gv9-mp8m-592r",
+      "aliases": [
+        "CVE-2025-57760",
+        "PYSEC-2025-243",
+        "PYSEC-2026-1526"
+      ],
+      "modified": "2026-07-13T07:26:37.090137812Z",
+      "published": "2025-08-25T16:21:04Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.5.1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "package": {
+            "name": "langflow-base",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow-base"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "0.5.1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-4hmc-cfm3-w43c",
+      "aliases": [
+        "CVE-2026-105699",
+        "PYSEC-2026-4230"
+      ],
+      "modified": "2026-10-15T14:56:20.801052430Z",
+      "published": "2026-10-07T20:35:12Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "1.6.8"
+                },
+                {
+                  "fixed": "1.9.1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-56m6-4mhw-h3g5",
+      "aliases": [
+        "CVE-2024-42835",
+        "PYSEC-2024-279"
+      ],
+      "modified": "2026-06-06T00:45:45.734704195Z",
+      "published": "2024-10-31T15:30:59Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "last_affected": "1.0.12"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-577h-p2hh-v4mv",
+      "aliases": [
+        "CVE-2025-34291",
+        "PYSEC-2025-78"
+      ],
+      "modified": "2026-05-29T21:00:16.278370494Z",
+      "published": "2025-12-06T00:31:36Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.7.0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-5993-7p27-66g5",
+      "aliases": [
+        "CVE-2025-68477",
+        "PYSEC-2026-1522"
+      ],
+      "modified": "2026-07-07T17:56:14.632296536Z",
+      "published": "2025-12-19T22:52:59Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.7.1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-5jjf-wcvf-923w",
+      "aliases": [
+        "CVE-2026-6597",
+        "PYSEC-2026-2565"
+      ],
+      "modified": "2026-07-13T16:43:07.977654924Z",
+      "published": "2026-04-20T03:34:42Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "last_affected": "1.8.3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-5p5r-57fx-pmfr",
+      "aliases": [
+        "CVE-2024-48061",
+        "PYSEC-2026-1523"
+      ],
+      "modified": "2026-07-07T17:57:09.072768614Z",
+      "published": "2024-11-05T00:31:28Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "last_affected": "1.0.18"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-79ph-745m-6wxq",
+      "aliases": [
+        "CVE-2026-42867",
+        "PYSEC-2026-2566"
+      ],
+      "modified": "2026-07-20T13:45:32.268383459Z",
+      "published": "2026-06-16T17:35:09Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.9.0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-7grx-3xcx-2xv5",
+      "aliases": [
+        "CVE-2026-33484",
+        "PYSEC-2026-80"
+      ],
+      "modified": "2026-06-06T01:00:08.179664691Z",
+      "published": "2026-03-20T20:47:10Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "1.0.0"
+                },
+                {
+                  "fixed": "1.9.0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-7hw8-6q6r-4276",
+      "aliases": [
+        "CVE-2026-55423",
+        "PYSEC-2026-222"
+      ],
+      "modified": "2026-09-24T15:00:04.766539580Z",
+      "published": "2026-06-19T21:17:01Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.7.0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-8c4j-f57c-35cf",
+      "aliases": [
+        "CVE-2026-34046",
+        "PYSEC-2026-2567",
+        "PYSEC-2026-2570"
+      ],
+      "modified": "2026-07-13T16:43:44.480752312Z",
+      "published": "2026-03-27T19:36:23Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.5.1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "package": {
+            "name": "langflow-base",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow-base"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "0.5.1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-8qpj-27x8-pwpq",
+      "aliases": [
+        "CVE-2026-10561",
+        "PYSEC-2026-4231"
+      ],
+      "modified": "2026-10-15T14:56:15.267276812Z",
+      "published": "2026-10-06T13:38:28Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.10.1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-9c59-2mvc-vfr8",
+      "aliases": [
+        "CVE-2026-33760",
+        "PYSEC-2026-242"
+      ],
+      "modified": "2026-07-20T13:45:32.249089678Z",
+      "published": "2026-06-16T17:34:21Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.9.0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-9fpm-3445-2vx4",
+      "aliases": [
+        "CVE-2026-7700",
+        "PYSEC-2026-4232"
+      ],
+      "modified": "2026-10-15T14:55:44.304926081Z",
+      "published": "2026-10-05T22:30:41Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "1.3.0"
+                },
+                {
+                  "fixed": "1.10.3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-9jpj-cph8-w449",
+      "aliases": [
+        "CVE-2026-6598",
+        "PYSEC-2026-2568"
+      ],
+      "modified": "2026-07-13T16:43:22.531865991Z",
+      "published": "2026-04-20T06:31:27Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.9.1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-9whx-c884-c68q",
+      "aliases": [
+        "CVE-2026-42048",
+        "PYSEC-2026-377"
+      ],
+      "modified": "2026-11-16T15:30:03.426639031Z",
+      "published": "2026-05-05T18:28:59Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.9.0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-c5cp-vx83-jhqx",
+      "aliases": [
+        "CVE-2026-21445",
+        "PYSEC-2026-1524",
+        "PYSEC-2026-2571"
+      ],
+      "modified": "2026-07-13T16:43:12.878765695Z",
+      "published": "2026-01-02T21:11:50Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow-base",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow-base"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "0.7.1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.7.1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-ccv6-r384-xp75",
+      "aliases": [
+        "CVE-2026-55447",
+        "PYSEC-2026-378"
+      ],
+      "modified": "2026-06-29T12:26:04.566579124Z",
+      "published": "2026-06-19T21:18:24Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.9.2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-cf6m-vc3m-7cgm",
+      "aliases": [
+        "CVE-2026-8505",
+        "PYSEC-2026-4233"
+      ],
+      "modified": "2026-10-15T14:56:16.866108219Z",
+      "published": "2026-10-05T22:31:22Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "1.7.0"
+                },
+                {
+                  "fixed": "1.9.1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-f43r-cc68-gpx4",
+      "aliases": [
+        "CVE-2025-68478",
+        "PYSEC-2025-125"
+      ],
+      "modified": "2026-06-06T00:45:48.719106148Z",
+      "published": "2025-12-19T22:53:13Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.7.1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-g22f-v6f7-2hrh",
+      "aliases": [
+        "CVE-2026-0770",
+        "PYSEC-2026-1525"
+      ],
+      "modified": "2026-07-07T17:56:40.532514419Z",
+      "published": "2026-01-23T06:31:24Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "last_affected": "1.7.3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-g2j9-7rj2-gm6c",
+      "aliases": [
+        "CVE-2026-33309",
+        "PYSEC-2026-79"
+      ],
+      "modified": "2026-06-06T01:00:08.146676869Z",
+      "published": "2026-03-19T17:46:43Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "1.2.0"
+                },
+                {
+                  "fixed": "1.9.0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-gh98-4phw-6fmw",
+      "aliases": [
+        "CVE-2026-105698",
+        "PYSEC-2026-4234",
+        "PYSEC-2026-4238"
+      ],
+      "modified": "2026-10-15T14:56:14.908470119Z",
+      "published": "2026-10-07T20:36:25Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "1.0.0"
+                },
+                {
+                  "fixed": "1.10.1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "package": {
+            "name": "langflow-base",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow-base"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "0.10.1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-j8f7-x8jm-wmm4",
+      "modified": "2026-10-06T13:45:06.468251407Z",
+      "published": "2026-10-06T13:39:57Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.10.3"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "package": {
+            "name": "langflow-base",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow-base"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "0.10.3"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "package": {
+            "name": "lfx",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/lfx"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.10.3"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "package": {
+            "name": "lfx-docling",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/lfx-docling"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "0.1.2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-jxw3-mjmx-3pqm",
+      "aliases": [
+        "CVE-2026-9205",
+        "PYSEC-2026-4235"
+      ],
+      "modified": "2026-10-15T14:56:00.653899238Z",
+      "published": "2026-10-05T22:31:35Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.10.1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-ph9w-r52h-28p7",
+      "aliases": [
+        "CVE-2026-33497",
+        "PYSEC-2026-81"
+      ],
+      "modified": "2026-06-06T01:00:08.133229562Z",
+      "published": "2026-03-20T20:56:14Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.7.1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-qg33-x2c5-6p44",
+      "aliases": [
+        "CVE-2024-37014",
+        "PYSEC-2024-177"
+      ],
+      "modified": "2025-01-21T18:26:19.321228Z",
+      "published": "2024-06-10T21:30:38Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.0.15"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-qrpv-q767-xqq2",
+      "aliases": [
+        "CVE-2026-55255",
+        "PYSEC-2026-221"
+      ],
+      "modified": "2026-07-07T22:30:08.905598564Z",
+      "published": "2026-06-19T21:16:46Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.9.1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-qwqc-p3q8-wcg9",
+      "aliases": [
+        "CVE-2026-55446",
+        "PYSEC-2026-223"
+      ],
+      "modified": "2026-06-26T00:11:24.844850404Z",
+      "published": "2026-06-19T21:17:37Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.0.19"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-rcjh-r59h-gq37",
+      "aliases": [
+        "CVE-2026-48520",
+        "PYSEC-2026-244"
+      ],
+      "modified": "2026-07-20T14:00:25.539415644Z",
+      "published": "2026-06-16T17:36:00Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.10.0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-rf6x-r45m-xv3w",
+      "aliases": [
+        "CVE-2026-33053",
+        "PYSEC-2026-78"
+      ],
+      "modified": "2026-06-06T01:00:08.159326981Z",
+      "published": "2026-03-18T12:58:35Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.9.0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-rvqx-wpfh-mfx7",
+      "aliases": [
+        "CVE-2025-3248",
+        "PYSEC-2025-36",
+        "PYSEC-2026-380"
+      ],
+      "modified": "2026-10-27T17:00:04.069278735Z",
+      "published": "2025-06-17T20:14:26Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.3.0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "package": {
+            "name": "langflow-base",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow-base"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "0.3.0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-v5ff-9q35-q26f",
+      "aliases": [
+        "CVE-2026-48519",
+        "PYSEC-2026-243"
+      ],
+      "modified": "2026-07-20T14:00:25.686242559Z",
+      "published": "2026-06-16T17:35:32Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.9.2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-v66p-f7x3-4794",
+      "aliases": [
+        "CVE-2026-6599",
+        "PYSEC-2026-2569"
+      ],
+      "modified": "2026-07-13T16:43:41.867331969Z",
+      "published": "2026-04-20T06:31:27Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "last_affected": "1.8.3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-v798-mcc6-2m3m",
+      "aliases": [
+        "CVE-2026-7873"
+      ],
+      "modified": "2026-10-23T21:00:05.302716406Z",
+      "published": "2026-06-30T21:31:44Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "1.0.0"
+                },
+                {
+                  "fixed": "1.10.1.rc0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-v8hw-mh8c-jxfc",
+      "aliases": [
+        "CVE-2026-33873",
+        "PYSEC-2026-82"
+      ],
+      "modified": "2026-06-06T01:00:08.177275641Z",
+      "published": "2026-03-26T18:31:36Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.9.0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-vwmf-pq79-vjvx",
+      "aliases": [
+        "CVE-2026-33017",
+        "PYSEC-2026-379"
+      ],
+      "modified": "2026-06-29T12:26:04.313587101Z",
+      "published": "2026-03-17T20:05:05Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.9.0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-w584-2h2r-2hvf",
+      "aliases": [
+        "CVE-2026-51886",
+        "PYSEC-2026-4236"
+      ],
+      "modified": "2026-10-15T14:55:56.967259869Z",
+      "published": "2026-10-05T22:31:00Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "1.7.2"
+                },
+                {
+                  "fixed": "1.10.1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-w794-rj3p-xv45",
+      "aliases": [
+        "CVE-2026-105697",
+        "PYSEC-2026-4237",
+        "PYSEC-2026-4239",
+        "PYSEC-2026-4241"
+      ],
+      "modified": "2026-10-15T14:55:59.006765723Z",
+      "published": "2026-10-07T20:36:35Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "1.1.2"
+                },
+                {
+                  "fixed": "1.10.3"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "package": {
+            "name": "langflow-base",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow-base"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0.1.2"
+                },
+                {
+                  "fixed": "0.10.3"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "package": {
+            "name": "lfx",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/lfx"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.10.3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-x223-p2gf-v735",
+      "aliases": [
+        "CVE-2026-55450",
+        "PYSEC-2026-224"
+      ],
+      "modified": "2026-06-26T00:11:14.174707076Z",
+      "published": "2026-06-17T18:43:12Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.9.1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PYSEC-2024-177",
+      "aliases": [
+        "CVE-2024-37014",
+        "GHSA-qg33-x2c5-6p44"
+      ],
+      "modified": "2026-06-10T17:02:02.798531622Z",
+      "published": "2024-06-10T20:15:15Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.0.0a3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PYSEC-2024-279",
+      "aliases": [
+        "CVE-2024-42835",
+        "GHSA-56m6-4mhw-h3g5"
+      ],
+      "modified": "2026-06-10T17:01:58.623738893Z",
+      "published": "2024-10-31T14:15:05.610Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "last_affected": "1.0.12"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PYSEC-2025-125",
+      "aliases": [
+        "CVE-2025-68478",
+        "GHSA-f43r-cc68-gpx4"
+      ],
+      "modified": "2026-05-20T09:19:04.363616Z",
+      "published": "2025-12-19T18:15:51.623Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.7.0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PYSEC-2025-243",
+      "aliases": [
+        "CVE-2025-57760",
+        "GHSA-4gv9-mp8m-592r",
+        "PYSEC-2026-1526"
+      ],
+      "modified": "2026-07-13T07:26:37.090137812Z",
+      "published": "2025-08-25T17:15:30.140Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.5.0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PYSEC-2025-36",
+      "aliases": [
+        "CVE-2025-3248",
+        "GHSA-rvqx-wpfh-mfx7",
+        "PYSEC-2026-380"
+      ],
+      "modified": "2026-06-29T12:26:09.078942560Z",
+      "published": "2025-04-07T15:15:44Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.3.0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PYSEC-2025-78",
+      "aliases": [
+        "CVE-2025-34291",
+        "GHSA-577h-p2hh-v4mv"
+      ],
+      "modified": "2026-06-10T17:01:58.704525618Z",
+      "published": "2025-12-05T23:15:47.433Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.7.0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PYSEC-2026-1521",
+      "aliases": [
+        "CVE-2024-9277",
+        "GHSA-355v-2rjx-fpx7"
+      ],
+      "modified": "2026-07-07T17:46:48.094155474Z",
+      "published": "2026-07-07T14:34:42.535963Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "last_affected": "1.0.18"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PYSEC-2026-1522",
+      "aliases": [
+        "CVE-2025-68477",
+        "GHSA-5993-7p27-66g5"
+      ],
+      "modified": "2026-07-07T17:46:48.092561812Z",
+      "published": "2026-07-07T16:03:13.875150Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.7.1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PYSEC-2026-1523",
+      "aliases": [
+        "CVE-2024-48061",
+        "GHSA-5p5r-57fx-pmfr"
+      ],
+      "modified": "2026-07-07T17:46:51.289205699Z",
+      "published": "2026-07-07T14:34:43.967860Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "last_affected": "1.0.18"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PYSEC-2026-1524",
+      "aliases": [
+        "CVE-2026-21445",
+        "GHSA-c5cp-vx83-jhqx",
+        "PYSEC-2026-2571"
+      ],
+      "modified": "2026-07-13T16:43:12.878765695Z",
+      "published": "2026-07-07T16:03:14.668260Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.7.1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PYSEC-2026-1525",
+      "aliases": [
+        "CVE-2026-0770",
+        "GHSA-g22f-v6f7-2hrh"
+      ],
+      "modified": "2026-07-07T17:46:36.796519977Z",
+      "published": "2026-07-07T16:03:20.066118Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "last_affected": "1.7.3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PYSEC-2026-221",
+      "aliases": [
+        "CVE-2026-55255",
+        "GHSA-qrpv-q767-xqq2"
+      ],
+      "modified": "2026-06-26T00:00:06.061343789Z",
+      "published": "2026-06-23T17:17:08.050Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.9.2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PYSEC-2026-222",
+      "aliases": [
+        "CVE-2026-55423",
+        "GHSA-7hw8-6q6r-4276"
+      ],
+      "modified": "2026-06-26T00:00:06.062833958Z",
+      "published": "2026-06-23T17:17:08.283Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.7.0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PYSEC-2026-223",
+      "aliases": [
+        "CVE-2026-55446",
+        "GHSA-qwqc-p3q8-wcg9"
+      ],
+      "modified": "2026-06-26T00:00:06.012034837Z",
+      "published": "2026-06-23T17:17:08.410Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.0.19"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PYSEC-2026-224",
+      "aliases": [
+        "CVE-2026-55450",
+        "GHSA-x223-p2gf-v735"
+      ],
+      "modified": "2026-06-26T00:00:06.051127409Z",
+      "published": "2026-06-23T17:17:08.663Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.9.1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PYSEC-2026-242",
+      "aliases": [
+        "CVE-2026-33760",
+        "GHSA-9c59-2mvc-vfr8"
+      ],
+      "modified": "2026-06-27T11:15:05.212755788Z",
+      "published": "2026-06-23T17:16:52.790Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.9.0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PYSEC-2026-243",
+      "aliases": [
+        "CVE-2026-48519",
+        "GHSA-v5ff-9q35-q26f"
+      ],
+      "modified": "2026-06-27T11:15:05.223546160Z",
+      "published": "2026-06-23T17:17:01.240Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.9.2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PYSEC-2026-244",
+      "aliases": [
+        "CVE-2026-48520",
+        "GHSA-rcjh-r59h-gq37"
+      ],
+      "modified": "2026-06-27T11:15:05.214869684Z",
+      "published": "2026-06-23T17:17:01.367Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.10.0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PYSEC-2026-2565",
+      "aliases": [
+        "CVE-2026-6597",
+        "GHSA-5jjf-wcvf-923w"
+      ],
+      "modified": "2026-07-13T16:32:01.397311167Z",
+      "published": "2026-07-13T15:02:51.378807Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "last_affected": "1.8.3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PYSEC-2026-2566",
+      "aliases": [
+        "CVE-2026-42867",
+        "GHSA-79ph-745m-6wxq"
+      ],
+      "modified": "2026-07-13T16:32:01.896181025Z",
+      "published": "2026-07-13T15:46:17.991583Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.9.0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PYSEC-2026-2567",
+      "aliases": [
+        "CVE-2026-34046",
+        "GHSA-8c4j-f57c-35cf",
+        "PYSEC-2026-2570"
+      ],
+      "modified": "2026-07-13T16:43:44.480752312Z",
+      "published": "2026-07-13T14:36:45.466607Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.5.1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PYSEC-2026-2568",
+      "aliases": [
+        "CVE-2026-6598",
+        "GHSA-9jpj-cph8-w449"
+      ],
+      "modified": "2026-07-13T16:32:01.886629772Z",
+      "published": "2026-07-13T15:02:51.594454Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.9.1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PYSEC-2026-2569",
+      "aliases": [
+        "CVE-2026-6599",
+        "GHSA-v66p-f7x3-4794"
+      ],
+      "modified": "2026-07-13T16:32:02.093225236Z",
+      "published": "2026-07-13T15:02:51.669243Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "last_affected": "1.8.3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PYSEC-2026-376",
+      "aliases": [
+        "CVE-2026-27966",
+        "GHSA-3645-fxcv-hqr4"
+      ],
+      "modified": "2026-07-01T20:22:55.821533Z",
+      "published": "2026-06-29T11:50:51.356749Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "last_affected": "1.8.0rc2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PYSEC-2026-377",
+      "aliases": [
+        "CVE-2026-42048",
+        "GHSA-9whx-c884-c68q"
+      ],
+      "modified": "2026-07-13T16:15:26.989199998Z",
+      "published": "2026-06-29T11:50:50.263156Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.9.0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PYSEC-2026-378",
+      "aliases": [
+        "CVE-2026-55447",
+        "GHSA-ccv6-r384-xp75"
+      ],
+      "modified": "2026-07-01T20:22:55.869683Z",
+      "published": "2026-06-29T11:50:52.436774Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.9.2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PYSEC-2026-379",
+      "aliases": [
+        "CVE-2026-33017",
+        "GHSA-vwmf-pq79-vjvx"
+      ],
+      "modified": "2026-07-13T16:15:26.964557430Z",
+      "published": "2026-06-29T11:50:44.729658Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.9.0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PYSEC-2026-4229",
+      "aliases": [
+        "CVE-2026-105741",
+        "GHSA-4f6c-2vvp-gw82"
+      ],
+      "modified": "2026-10-15T14:45:07.350041709Z",
+      "published": "2026-10-15T10:22:47.894577Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "1.5.0"
+                },
+                {
+                  "fixed": "1.10.3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PYSEC-2026-4230",
+      "aliases": [
+        "CVE-2026-105699",
+        "GHSA-4hmc-cfm3-w43c"
+      ],
+      "modified": "2026-10-15T14:45:08.145989636Z",
+      "published": "2026-10-15T10:22:48.587747Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "1.6.8"
+                },
+                {
+                  "fixed": "1.9.1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PYSEC-2026-4231",
+      "aliases": [
+        "CVE-2026-10561",
+        "GHSA-8qpj-27x8-pwpq"
+      ],
+      "modified": "2026-10-15T14:45:04.428773289Z",
+      "published": "2026-10-15T10:22:46.547882Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.10.1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PYSEC-2026-4232",
+      "aliases": [
+        "CVE-2026-7700",
+        "GHSA-9fpm-3445-2vx4"
+      ],
+      "modified": "2026-10-15T14:45:08.245738003Z",
+      "published": "2026-10-15T10:22:44.057839Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "1.3.0"
+                },
+                {
+                  "fixed": "1.10.3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PYSEC-2026-4233",
+      "aliases": [
+        "CVE-2026-8505",
+        "GHSA-cf6m-vc3m-7cgm"
+      ],
+      "modified": "2026-10-15T14:45:12.948594146Z",
+      "published": "2026-10-15T10:22:44.220122Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "1.7.0"
+                },
+                {
+                  "fixed": "1.9.1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PYSEC-2026-4234",
+      "aliases": [
+        "CVE-2026-105698",
+        "GHSA-gh98-4phw-6fmw",
+        "PYSEC-2026-4238"
+      ],
+      "modified": "2026-10-15T14:56:14.908470119Z",
+      "published": "2026-10-15T10:22:48.667698Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "1.0.0"
+                },
+                {
+                  "fixed": "1.10.1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PYSEC-2026-4235",
+      "aliases": [
+        "CVE-2026-9205",
+        "GHSA-jxw3-mjmx-3pqm"
+      ],
+      "modified": "2026-10-15T14:45:11.730594915Z",
+      "published": "2026-10-15T10:22:44.298291Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.10.1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PYSEC-2026-4236",
+      "aliases": [
+        "CVE-2026-51886",
+        "GHSA-w584-2h2r-2hvf"
+      ],
+      "modified": "2026-10-15T14:45:10.929036450Z",
+      "published": "2026-10-15T10:22:44.141747Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "1.7.2"
+                },
+                {
+                  "fixed": "1.10.1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PYSEC-2026-4237",
+      "aliases": [
+        "CVE-2026-105697",
+        "GHSA-w794-rj3p-xv45",
+        "PYSEC-2026-4239",
+        "PYSEC-2026-4241"
+      ],
+      "modified": "2026-10-15T14:55:59.006765723Z",
+      "published": "2026-10-15T10:22:48.817784Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "1.1.2"
+                },
+                {
+                  "fixed": "1.10.3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PYSEC-2026-78",
+      "aliases": [
+        "CVE-2026-33053",
+        "GHSA-rf6x-r45m-xv3w"
+      ],
+      "modified": "2026-05-20T09:19:04.454769Z",
+      "published": "2026-03-20T07:16:13.160Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.9.0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PYSEC-2026-79",
+      "aliases": [
+        "CVE-2026-33309",
+        "GHSA-g2j9-7rj2-gm6c"
+      ],
+      "modified": "2026-05-20T09:19:04.514929Z",
+      "published": "2026-03-24T13:16:02.983Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "1.2.0"
+                },
+                {
+                  "fixed": "1.9.0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PYSEC-2026-80",
+      "aliases": [
+        "CVE-2026-33484",
+        "GHSA-7grx-3xcx-2xv5"
+      ],
+      "modified": "2026-05-20T09:19:04.571976Z",
+      "published": "2026-03-24T14:16:30.607Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "1.0.0"
+                },
+                {
+                  "fixed": "1.9.0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PYSEC-2026-81",
+      "aliases": [
+        "CVE-2026-33497",
+        "GHSA-ph9w-r52h-28p7"
+      ],
+      "modified": "2026-05-20T09:19:04.629583Z",
+      "published": "2026-03-24T14:16:30.780Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.7.1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PYSEC-2026-82",
+      "aliases": [
+        "CVE-2026-33873",
+        "GHSA-v8hw-mh8c-jxfc"
+      ],
+      "modified": "2026-05-20T09:19:04.693650Z",
+      "published": "2026-03-27T21:17:23.953Z",
+      "affected": [
+        {
+          "package": {
+            "name": "langflow",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.9.0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

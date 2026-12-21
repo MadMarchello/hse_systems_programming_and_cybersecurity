@@ -1,0 +1,2364 @@
+{
+  "source": "https://github.com/CVEProject/cvelistV5",
+  "schema": "https://github.com/CVEProject/cve-schema/blob/main/schema/CVE_Record_Format.json",
+  "revision": "0c29c8c769374515e2552b41b3ee5afa21d97592",
+  "retrieved_at": "2026-11-24T16:13:44+00:00",
+  "total_requested": 229,
+  "total_retrieved": 229,
+  "total_with_credits": 46,
+  "credit_roles": [
+    "finder",
+    "reporter"
+  ],
+  "untyped_credit_default": "finder",
+  "data": [
+    {
+      "cve_id": "CVE-2024-37014",
+      "cna": "mitre",
+      "cna_org_id": "8254265b-2729-46b6-b9e3-3dfca2d5bfca",
+      "assigner_org_id": "8254265b-2729-46b6-b9e3-3dfca2d5bfca",
+      "nvd_source": "cve@mitre.org",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2024/37xxx/CVE-2024-37014.json"
+    },
+    {
+      "cve_id": "CVE-2024-42835",
+      "cna": "mitre",
+      "cna_org_id": "8254265b-2729-46b6-b9e3-3dfca2d5bfca",
+      "assigner_org_id": "8254265b-2729-46b6-b9e3-3dfca2d5bfca",
+      "nvd_source": "cve@mitre.org",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2024/42xxx/CVE-2024-42835.json"
+    },
+    {
+      "cve_id": "CVE-2024-48061",
+      "cna": "mitre",
+      "cna_org_id": "8254265b-2729-46b6-b9e3-3dfca2d5bfca",
+      "assigner_org_id": "8254265b-2729-46b6-b9e3-3dfca2d5bfca",
+      "nvd_source": "cve@mitre.org",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2024/48xxx/CVE-2024-48061.json"
+    },
+    {
+      "cve_id": "CVE-2024-7297",
+      "cna": "tenable",
+      "cna_org_id": "5ac1ecc2-367a-4d16-a0b2-35d495ddd0be",
+      "assigner_org_id": "5ac1ecc2-367a-4d16-a0b2-35d495ddd0be",
+      "nvd_source": "vulnreport@tenable.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2024/7xxx/CVE-2024-7297.json"
+    },
+    {
+      "cve_id": "CVE-2024-9277",
+      "cna": "VulDB",
+      "cna_org_id": "1af790b2-7ee1-4545-860a-a788eba489b5",
+      "assigner_org_id": "1af790b2-7ee1-4545-860a-a788eba489b5",
+      "nvd_source": "cna@vuldb.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "reporter",
+          "value": "HRP_0 (VulDB User)"
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2024/9xxx/CVE-2024-9277.json"
+    },
+    {
+      "cve_id": "CVE-2025-3248",
+      "cna": "VulnCheck",
+      "cna_org_id": "83251b91-4cc7-4094-a5c7-464a1b83ea10",
+      "assigner_org_id": "83251b91-4cc7-4094-a5c7-464a1b83ea10",
+      "nvd_source": "disclosure@vulncheck.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "finder",
+          "value": "Naveen Sunkavally of Horizon3.ai"
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2025/3xxx/CVE-2025-3248.json"
+    },
+    {
+      "cve_id": "CVE-2025-34291",
+      "cna": "VulnCheck",
+      "cna_org_id": "83251b91-4cc7-4094-a5c7-464a1b83ea10",
+      "assigner_org_id": "83251b91-4cc7-4094-a5c7-464a1b83ea10",
+      "nvd_source": "disclosure@vulncheck.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "finder",
+          "value": "Fenix Qiao (aka 13ph03nix) from Obsidian Security"
+        },
+        {
+          "lang": "en",
+          "type": "finder",
+          "value": "Shuyang Wang from Obsidian Security"
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2025/34xxx/CVE-2025-34291.json"
+    },
+    {
+      "cve_id": "CVE-2025-57760",
+      "cna": "GitHub_M",
+      "cna_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "assigner_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "nvd_source": "security-advisories@github.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2025/57xxx/CVE-2025-57760.json"
+    },
+    {
+      "cve_id": "CVE-2025-68477",
+      "cna": "GitHub_M",
+      "cna_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "assigner_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "nvd_source": "security-advisories@github.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2025/68xxx/CVE-2025-68477.json"
+    },
+    {
+      "cve_id": "CVE-2025-68478",
+      "cna": "GitHub_M",
+      "cna_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "assigner_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "nvd_source": "security-advisories@github.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2025/68xxx/CVE-2025-68478.json"
+    },
+    {
+      "cve_id": "CVE-2026-0768",
+      "cna": "zdi",
+      "cna_org_id": "99f1926a-a320-47d8-bbb5-42feb611262e",
+      "assigner_org_id": "99f1926a-a320-47d8-bbb5-42feb611262e",
+      "nvd_source": "zdi-disclosures@trendmicro.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/0xxx/CVE-2026-0768.json"
+    },
+    {
+      "cve_id": "CVE-2026-0769",
+      "cna": "zdi",
+      "cna_org_id": "99f1926a-a320-47d8-bbb5-42feb611262e",
+      "assigner_org_id": "99f1926a-a320-47d8-bbb5-42feb611262e",
+      "nvd_source": "zdi-disclosures@trendmicro.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/0xxx/CVE-2026-0769.json"
+    },
+    {
+      "cve_id": "CVE-2026-0770",
+      "cna": "zdi",
+      "cna_org_id": "99f1926a-a320-47d8-bbb5-42feb611262e",
+      "assigner_org_id": "99f1926a-a320-47d8-bbb5-42feb611262e",
+      "nvd_source": "zdi-disclosures@trendmicro.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/0xxx/CVE-2026-0770.json"
+    },
+    {
+      "cve_id": "CVE-2026-0771",
+      "cna": "zdi",
+      "cna_org_id": "99f1926a-a320-47d8-bbb5-42feb611262e",
+      "assigner_org_id": "99f1926a-a320-47d8-bbb5-42feb611262e",
+      "nvd_source": "zdi-disclosures@trendmicro.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/0xxx/CVE-2026-0771.json"
+    },
+    {
+      "cve_id": "CVE-2026-0772",
+      "cna": "zdi",
+      "cna_org_id": "99f1926a-a320-47d8-bbb5-42feb611262e",
+      "assigner_org_id": "99f1926a-a320-47d8-bbb5-42feb611262e",
+      "nvd_source": "zdi-disclosures@trendmicro.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/0xxx/CVE-2026-0772.json"
+    },
+    {
+      "cve_id": "CVE-2026-10128",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "finder",
+          "value": "Kolega.dev (kolega-ai-dev)"
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/10xxx/CVE-2026-10128.json"
+    },
+    {
+      "cve_id": "CVE-2026-101288",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/101xxx/CVE-2026-101288.json"
+    },
+    {
+      "cve_id": "CVE-2026-10129",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/10xxx/CVE-2026-10129.json"
+    },
+    {
+      "cve_id": "CVE-2026-101329",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/101xxx/CVE-2026-101329.json"
+    },
+    {
+      "cve_id": "CVE-2026-101331",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/101xxx/CVE-2026-101331.json"
+    },
+    {
+      "cve_id": "CVE-2026-10134",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/10xxx/CVE-2026-10134.json"
+    },
+    {
+      "cve_id": "CVE-2026-10140",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "finder",
+          "value": "The vulnerability was reported to IBM by Harish Kolla (GitHub: Har1sh-k)."
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/10xxx/CVE-2026-10140.json"
+    },
+    {
+      "cve_id": "CVE-2026-101861",
+      "cna": "VulnCheck",
+      "cna_org_id": "83251b91-4cc7-4094-a5c7-464a1b83ea10",
+      "assigner_org_id": "83251b91-4cc7-4094-a5c7-464a1b83ea10",
+      "nvd_source": "disclosure@vulncheck.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "finder",
+          "value": "Weblover"
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/101xxx/CVE-2026-101861.json"
+    },
+    {
+      "cve_id": "CVE-2026-102590",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/102xxx/CVE-2026-102590.json"
+    },
+    {
+      "cve_id": "CVE-2026-103092",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/103xxx/CVE-2026-103092.json"
+    },
+    {
+      "cve_id": "CVE-2026-103360",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/103xxx/CVE-2026-103360.json"
+    },
+    {
+      "cve_id": "CVE-2026-104308",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/104xxx/CVE-2026-104308.json"
+    },
+    {
+      "cve_id": "CVE-2026-104309",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/104xxx/CVE-2026-104309.json"
+    },
+    {
+      "cve_id": "CVE-2026-104310",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/104xxx/CVE-2026-104310.json"
+    },
+    {
+      "cve_id": "CVE-2026-104312",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/104xxx/CVE-2026-104312.json"
+    },
+    {
+      "cve_id": "CVE-2026-104314",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/104xxx/CVE-2026-104314.json"
+    },
+    {
+      "cve_id": "CVE-2026-104315",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/104xxx/CVE-2026-104315.json"
+    },
+    {
+      "cve_id": "CVE-2026-104316",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/104xxx/CVE-2026-104316.json"
+    },
+    {
+      "cve_id": "CVE-2026-104317",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/104xxx/CVE-2026-104317.json"
+    },
+    {
+      "cve_id": "CVE-2026-104324",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/104xxx/CVE-2026-104324.json"
+    },
+    {
+      "cve_id": "CVE-2026-104328",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/104xxx/CVE-2026-104328.json"
+    },
+    {
+      "cve_id": "CVE-2026-104331",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/104xxx/CVE-2026-104331.json"
+    },
+    {
+      "cve_id": "CVE-2026-104334",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/104xxx/CVE-2026-104334.json"
+    },
+    {
+      "cve_id": "CVE-2026-104335",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/104xxx/CVE-2026-104335.json"
+    },
+    {
+      "cve_id": "CVE-2026-104339",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/104xxx/CVE-2026-104339.json"
+    },
+    {
+      "cve_id": "CVE-2026-10546",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/10xxx/CVE-2026-10546.json"
+    },
+    {
+      "cve_id": "CVE-2026-10547",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "finder",
+          "value": "Sergio Cabrera (ddlxstudio)"
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/10xxx/CVE-2026-10547.json"
+    },
+    {
+      "cve_id": "CVE-2026-10560",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/10xxx/CVE-2026-10560.json"
+    },
+    {
+      "cve_id": "CVE-2026-10561",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/10xxx/CVE-2026-10561.json"
+    },
+    {
+      "cve_id": "CVE-2026-10564",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/10xxx/CVE-2026-10564.json"
+    },
+    {
+      "cve_id": "CVE-2026-105697",
+      "cna": "GitHub_M",
+      "cna_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "assigner_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "nvd_source": "security-advisories@github.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/105xxx/CVE-2026-105697.json"
+    },
+    {
+      "cve_id": "CVE-2026-105698",
+      "cna": "GitHub_M",
+      "cna_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "assigner_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "nvd_source": "security-advisories@github.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/105xxx/CVE-2026-105698.json"
+    },
+    {
+      "cve_id": "CVE-2026-105699",
+      "cna": "GitHub_M",
+      "cna_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "assigner_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "nvd_source": "security-advisories@github.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/105xxx/CVE-2026-105699.json"
+    },
+    {
+      "cve_id": "CVE-2026-105740",
+      "cna": "GitHub_M",
+      "cna_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "assigner_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "nvd_source": "security-advisories@github.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/105xxx/CVE-2026-105740.json"
+    },
+    {
+      "cve_id": "CVE-2026-105741",
+      "cna": "GitHub_M",
+      "cna_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "assigner_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "nvd_source": "security-advisories@github.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/105xxx/CVE-2026-105741.json"
+    },
+    {
+      "cve_id": "CVE-2026-10700",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "finder",
+          "value": "Sergio Cabrera (nekros1xx)"
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/10xxx/CVE-2026-10700.json"
+    },
+    {
+      "cve_id": "CVE-2026-107326",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/107xxx/CVE-2026-107326.json"
+    },
+    {
+      "cve_id": "CVE-2026-107327",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/107xxx/CVE-2026-107327.json"
+    },
+    {
+      "cve_id": "CVE-2026-107328",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/107xxx/CVE-2026-107328.json"
+    },
+    {
+      "cve_id": "CVE-2026-107329",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/107xxx/CVE-2026-107329.json"
+    },
+    {
+      "cve_id": "CVE-2026-107366",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/107xxx/CVE-2026-107366.json"
+    },
+    {
+      "cve_id": "CVE-2026-110186",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/110xxx/CVE-2026-110186.json"
+    },
+    {
+      "cve_id": "CVE-2026-110190",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/110xxx/CVE-2026-110190.json"
+    },
+    {
+      "cve_id": "CVE-2026-110192",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/110xxx/CVE-2026-110192.json"
+    },
+    {
+      "cve_id": "CVE-2026-110193",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/110xxx/CVE-2026-110193.json"
+    },
+    {
+      "cve_id": "CVE-2026-110196",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/110xxx/CVE-2026-110196.json"
+    },
+    {
+      "cve_id": "CVE-2026-110200",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/110xxx/CVE-2026-110200.json"
+    },
+    {
+      "cve_id": "CVE-2026-110244",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/110xxx/CVE-2026-110244.json"
+    },
+    {
+      "cve_id": "CVE-2026-110245",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/110xxx/CVE-2026-110245.json"
+    },
+    {
+      "cve_id": "CVE-2026-110309",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/110xxx/CVE-2026-110309.json"
+    },
+    {
+      "cve_id": "CVE-2026-12763",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/12xxx/CVE-2026-12763.json"
+    },
+    {
+      "cve_id": "CVE-2026-12765",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/12xxx/CVE-2026-12765.json"
+    },
+    {
+      "cve_id": "CVE-2026-12766",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/12xxx/CVE-2026-12766.json"
+    },
+    {
+      "cve_id": "CVE-2026-12767",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/12xxx/CVE-2026-12767.json"
+    },
+    {
+      "cve_id": "CVE-2026-12822",
+      "cna": "VulDB",
+      "cna_org_id": "1af790b2-7ee1-4545-860a-a788eba489b5",
+      "assigner_org_id": "1af790b2-7ee1-4545-860a-a788eba489b5",
+      "nvd_source": "cna@vuldb.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "reporter",
+          "value": "ST4R (VulDB User)"
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/12xxx/CVE-2026-12822.json"
+    },
+    {
+      "cve_id": "CVE-2026-12940",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/12xxx/CVE-2026-12940.json"
+    },
+    {
+      "cve_id": "CVE-2026-12942",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/12xxx/CVE-2026-12942.json"
+    },
+    {
+      "cve_id": "CVE-2026-12944",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "reporter",
+          "value": "CVE-2026-12944 was reported to IBM by KIM MINJUN (GitHub: 31n6)."
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/12xxx/CVE-2026-12944.json"
+    },
+    {
+      "cve_id": "CVE-2026-12945",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/12xxx/CVE-2026-12945.json"
+    },
+    {
+      "cve_id": "CVE-2026-12946",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/12xxx/CVE-2026-12946.json"
+    },
+    {
+      "cve_id": "CVE-2026-13435",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/13xxx/CVE-2026-13435.json"
+    },
+    {
+      "cve_id": "CVE-2026-13442",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/13xxx/CVE-2026-13442.json"
+    },
+    {
+      "cve_id": "CVE-2026-13444",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/13xxx/CVE-2026-13444.json"
+    },
+    {
+      "cve_id": "CVE-2026-13445",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/13xxx/CVE-2026-13445.json"
+    },
+    {
+      "cve_id": "CVE-2026-13446",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/13xxx/CVE-2026-13446.json"
+    },
+    {
+      "cve_id": "CVE-2026-13448",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/13xxx/CVE-2026-13448.json"
+    },
+    {
+      "cve_id": "CVE-2026-14470",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/14xxx/CVE-2026-14470.json"
+    },
+    {
+      "cve_id": "CVE-2026-14499",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/14xxx/CVE-2026-14499.json"
+    },
+    {
+      "cve_id": "CVE-2026-17621",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/17xxx/CVE-2026-17621.json"
+    },
+    {
+      "cve_id": "CVE-2026-17622",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/17xxx/CVE-2026-17622.json"
+    },
+    {
+      "cve_id": "CVE-2026-17623",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "finder",
+          "value": "CVEs reported to IBM: CVE-2026-8446 by odgrso (GMO CyberSecurity by Ierae, Inc.); CVE-2026-17626 by Thai Son Dinh (VinSOC Labs, (R&amp;D)."
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/17xxx/CVE-2026-17623.json"
+    },
+    {
+      "cve_id": "CVE-2026-17624",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/17xxx/CVE-2026-17624.json"
+    },
+    {
+      "cve_id": "CVE-2026-17625",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "finder",
+          "value": "CVEs reported to IBM: CVE-2026-8446 by odgrso (GMO CyberSecurity by Ierae, Inc.); CVE-2026-17626 by Thai Son Dinh (VinSOC Labs, (R&amp;D)."
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/17xxx/CVE-2026-17625.json"
+    },
+    {
+      "cve_id": "CVE-2026-17626",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "finder",
+          "value": "CVEs reported to IBM: CVE-2026-8446 by odgrso (GMO CyberSecurity by Ierae, Inc.); CVE-2026-17626 by Thai Son Dinh (VinSOC Labs, (R&amp;D)."
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/17xxx/CVE-2026-17626.json"
+    },
+    {
+      "cve_id": "CVE-2026-17627",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/17xxx/CVE-2026-17627.json"
+    },
+    {
+      "cve_id": "CVE-2026-17628",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/17xxx/CVE-2026-17628.json"
+    },
+    {
+      "cve_id": "CVE-2026-17630",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "finder",
+          "value": "CVEs reported to IBM: CVE-2026-8446 by odgrso (GMO CyberSecurity by Ierae, Inc.); CVE-2026-17626 by Thai Son Dinh (VinSOC Labs, (R&amp;D)."
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/17xxx/CVE-2026-17630.json"
+    },
+    {
+      "cve_id": "CVE-2026-17631",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/17xxx/CVE-2026-17631.json"
+    },
+    {
+      "cve_id": "CVE-2026-17632",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/17xxx/CVE-2026-17632.json"
+    },
+    {
+      "cve_id": "CVE-2026-17633",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/17xxx/CVE-2026-17633.json"
+    },
+    {
+      "cve_id": "CVE-2026-18545",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/18xxx/CVE-2026-18545.json"
+    },
+    {
+      "cve_id": "CVE-2026-18729",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/18xxx/CVE-2026-18729.json"
+    },
+    {
+      "cve_id": "CVE-2026-18891",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/18xxx/CVE-2026-18891.json"
+    },
+    {
+      "cve_id": "CVE-2026-18894",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/18xxx/CVE-2026-18894.json"
+    },
+    {
+      "cve_id": "CVE-2026-18899",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/18xxx/CVE-2026-18899.json"
+    },
+    {
+      "cve_id": "CVE-2026-18904",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/18xxx/CVE-2026-18904.json"
+    },
+    {
+      "cve_id": "CVE-2026-19286",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/19xxx/CVE-2026-19286.json"
+    },
+    {
+      "cve_id": "CVE-2026-19294",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/19xxx/CVE-2026-19294.json"
+    },
+    {
+      "cve_id": "CVE-2026-19295",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/19xxx/CVE-2026-19295.json"
+    },
+    {
+      "cve_id": "CVE-2026-19297",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/19xxx/CVE-2026-19297.json"
+    },
+    {
+      "cve_id": "CVE-2026-19298",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/19xxx/CVE-2026-19298.json"
+    },
+    {
+      "cve_id": "CVE-2026-19299",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/19xxx/CVE-2026-19299.json"
+    },
+    {
+      "cve_id": "CVE-2026-19300",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/19xxx/CVE-2026-19300.json"
+    },
+    {
+      "cve_id": "CVE-2026-19301",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/19xxx/CVE-2026-19301.json"
+    },
+    {
+      "cve_id": "CVE-2026-19302",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/19xxx/CVE-2026-19302.json"
+    },
+    {
+      "cve_id": "CVE-2026-19303",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/19xxx/CVE-2026-19303.json"
+    },
+    {
+      "cve_id": "CVE-2026-19304",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "finder",
+          "value": "The vulnerability for CVE-2026-19304 was reported to IBM by Sushrut Hundikar."
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/19xxx/CVE-2026-19304.json"
+    },
+    {
+      "cve_id": "CVE-2026-19305",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/19xxx/CVE-2026-19305.json"
+    },
+    {
+      "cve_id": "CVE-2026-19306",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/19xxx/CVE-2026-19306.json"
+    },
+    {
+      "cve_id": "CVE-2026-19875",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/19xxx/CVE-2026-19875.json"
+    },
+    {
+      "cve_id": "CVE-2026-21445",
+      "cna": "GitHub_M",
+      "cna_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "assigner_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "nvd_source": "security-advisories@github.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/21xxx/CVE-2026-21445.json"
+    },
+    {
+      "cve_id": "CVE-2026-27966",
+      "cna": "GitHub_M",
+      "cna_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "assigner_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "nvd_source": "security-advisories@github.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/27xxx/CVE-2026-27966.json"
+    },
+    {
+      "cve_id": "CVE-2026-33017",
+      "cna": "GitHub_M",
+      "cna_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "assigner_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "nvd_source": "security-advisories@github.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/33xxx/CVE-2026-33017.json"
+    },
+    {
+      "cve_id": "CVE-2026-33053",
+      "cna": "GitHub_M",
+      "cna_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "assigner_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "nvd_source": "security-advisories@github.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/33xxx/CVE-2026-33053.json"
+    },
+    {
+      "cve_id": "CVE-2026-33309",
+      "cna": "GitHub_M",
+      "cna_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "assigner_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "nvd_source": "security-advisories@github.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/33xxx/CVE-2026-33309.json"
+    },
+    {
+      "cve_id": "CVE-2026-33475",
+      "cna": "GitHub_M",
+      "cna_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "assigner_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "nvd_source": "security-advisories@github.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/33xxx/CVE-2026-33475.json"
+    },
+    {
+      "cve_id": "CVE-2026-33484",
+      "cna": "GitHub_M",
+      "cna_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "assigner_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "nvd_source": "security-advisories@github.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/33xxx/CVE-2026-33484.json"
+    },
+    {
+      "cve_id": "CVE-2026-33497",
+      "cna": "GitHub_M",
+      "cna_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "assigner_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "nvd_source": "security-advisories@github.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/33xxx/CVE-2026-33497.json"
+    },
+    {
+      "cve_id": "CVE-2026-3357",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "finder",
+          "value": "This vulnerability was reported to IBM by Weblover."
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/3xxx/CVE-2026-3357.json"
+    },
+    {
+      "cve_id": "CVE-2026-33760",
+      "cna": "GitHub_M",
+      "cna_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "assigner_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "nvd_source": "security-advisories@github.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/33xxx/CVE-2026-33760.json"
+    },
+    {
+      "cve_id": "CVE-2026-33873",
+      "cna": "GitHub_M",
+      "cna_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "assigner_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "nvd_source": "security-advisories@github.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/33xxx/CVE-2026-33873.json"
+    },
+    {
+      "cve_id": "CVE-2026-34046",
+      "cna": "GitHub_M",
+      "cna_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "assigner_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "nvd_source": "security-advisories@github.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/34xxx/CVE-2026-34046.json"
+    },
+    {
+      "cve_id": "CVE-2026-42048",
+      "cna": "GitHub_M",
+      "cna_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "assigner_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "nvd_source": "security-advisories@github.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/42xxx/CVE-2026-42048.json"
+    },
+    {
+      "cve_id": "CVE-2026-42867",
+      "cna": "GitHub_M",
+      "cna_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "assigner_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "nvd_source": "security-advisories@github.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/42xxx/CVE-2026-42867.json"
+    },
+    {
+      "cve_id": "CVE-2026-48519",
+      "cna": "GitHub_M",
+      "cna_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "assigner_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "nvd_source": "security-advisories@github.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/48xxx/CVE-2026-48519.json"
+    },
+    {
+      "cve_id": "CVE-2026-48520",
+      "cna": "GitHub_M",
+      "cna_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "assigner_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "nvd_source": "security-advisories@github.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/48xxx/CVE-2026-48520.json"
+    },
+    {
+      "cve_id": "CVE-2026-51886",
+      "cna": "mitre",
+      "cna_org_id": "8254265b-2729-46b6-b9e3-3dfca2d5bfca",
+      "assigner_org_id": "8254265b-2729-46b6-b9e3-3dfca2d5bfca",
+      "nvd_source": "cve@mitre.org",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/51xxx/CVE-2026-51886.json"
+    },
+    {
+      "cve_id": "CVE-2026-51888",
+      "cna": "mitre",
+      "cna_org_id": "8254265b-2729-46b6-b9e3-3dfca2d5bfca",
+      "assigner_org_id": "8254265b-2729-46b6-b9e3-3dfca2d5bfca",
+      "nvd_source": "cve@mitre.org",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/51xxx/CVE-2026-51888.json"
+    },
+    {
+      "cve_id": "CVE-2026-55255",
+      "cna": "GitHub_M",
+      "cna_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "assigner_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "nvd_source": "security-advisories@github.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/55xxx/CVE-2026-55255.json"
+    },
+    {
+      "cve_id": "CVE-2026-55423",
+      "cna": "GitHub_M",
+      "cna_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "assigner_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "nvd_source": "security-advisories@github.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/55xxx/CVE-2026-55423.json"
+    },
+    {
+      "cve_id": "CVE-2026-55446",
+      "cna": "GitHub_M",
+      "cna_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "assigner_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "nvd_source": "security-advisories@github.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/55xxx/CVE-2026-55446.json"
+    },
+    {
+      "cve_id": "CVE-2026-55447",
+      "cna": "GitHub_M",
+      "cna_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "assigner_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "nvd_source": "security-advisories@github.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/55xxx/CVE-2026-55447.json"
+    },
+    {
+      "cve_id": "CVE-2026-55450",
+      "cna": "GitHub_M",
+      "cna_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "assigner_org_id": "a0819718-46f1-4df5-94e2-005712e83aaa",
+      "nvd_source": "security-advisories@github.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/55xxx/CVE-2026-55450.json"
+    },
+    {
+      "cve_id": "CVE-2026-6542",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/6xxx/CVE-2026-6542.json"
+    },
+    {
+      "cve_id": "CVE-2026-6596",
+      "cna": "VulDB",
+      "cna_org_id": "1af790b2-7ee1-4545-860a-a788eba489b5",
+      "assigner_org_id": "1af790b2-7ee1-4545-860a-a788eba489b5",
+      "nvd_source": "cna@vuldb.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "reporter",
+          "value": "Eric-d (VulDB User)"
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/6xxx/CVE-2026-6596.json"
+    },
+    {
+      "cve_id": "CVE-2026-6597",
+      "cna": "VulDB",
+      "cna_org_id": "1af790b2-7ee1-4545-860a-a788eba489b5",
+      "assigner_org_id": "1af790b2-7ee1-4545-860a-a788eba489b5",
+      "nvd_source": "cna@vuldb.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "reporter",
+          "value": "Eric-d (VulDB User)"
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/6xxx/CVE-2026-6597.json"
+    },
+    {
+      "cve_id": "CVE-2026-6598",
+      "cna": "VulDB",
+      "cna_org_id": "1af790b2-7ee1-4545-860a-a788eba489b5",
+      "assigner_org_id": "1af790b2-7ee1-4545-860a-a788eba489b5",
+      "nvd_source": "cna@vuldb.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "reporter",
+          "value": "Eric-f (VulDB User)"
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/6xxx/CVE-2026-6598.json"
+    },
+    {
+      "cve_id": "CVE-2026-6599",
+      "cna": "VulDB",
+      "cna_org_id": "1af790b2-7ee1-4545-860a-a788eba489b5",
+      "assigner_org_id": "1af790b2-7ee1-4545-860a-a788eba489b5",
+      "nvd_source": "cna@vuldb.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "reporter",
+          "value": "Eric-f (VulDB User)"
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/6xxx/CVE-2026-6599.json"
+    },
+    {
+      "cve_id": "CVE-2026-6600",
+      "cna": "VulDB",
+      "cna_org_id": "1af790b2-7ee1-4545-860a-a788eba489b5",
+      "assigner_org_id": "1af790b2-7ee1-4545-860a-a788eba489b5",
+      "nvd_source": "cna@vuldb.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "reporter",
+          "value": "Eric-f (VulDB User)"
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/6xxx/CVE-2026-6600.json"
+    },
+    {
+      "cve_id": "CVE-2026-7524",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "finder",
+          "value": "This vulnerability was reported to IBM by Ori Lahav (Rubrik Inc.)."
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/7xxx/CVE-2026-7524.json"
+    },
+    {
+      "cve_id": "CVE-2026-7528",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "finder",
+          "value": "This vulnerability was reported to IBM by Ori Lahav (Rubrik Inc.)."
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/7xxx/CVE-2026-7528.json"
+    },
+    {
+      "cve_id": "CVE-2026-76059",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/76xxx/CVE-2026-76059.json"
+    },
+    {
+      "cve_id": "CVE-2026-7646",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "finder",
+          "value": "CVEs reported to IBM: CVE-2026-8446 by odgrso (GMO CyberSecurity by Ierae, Inc.); CVE-2026-17626 by Thai Son Dinh (VinSOC Labs, (R&amp;D)."
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/7xxx/CVE-2026-7646.json"
+    },
+    {
+      "cve_id": "CVE-2026-7657",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/7xxx/CVE-2026-7657.json"
+    },
+    {
+      "cve_id": "CVE-2026-7658",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "finder",
+          "value": "Sergio Cabrera (ddlxstudio)"
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/7xxx/CVE-2026-7658.json"
+    },
+    {
+      "cve_id": "CVE-2026-7663",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/7xxx/CVE-2026-7663.json"
+    },
+    {
+      "cve_id": "CVE-2026-7664",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/7xxx/CVE-2026-7664.json"
+    },
+    {
+      "cve_id": "CVE-2026-7667",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/7xxx/CVE-2026-7667.json"
+    },
+    {
+      "cve_id": "CVE-2026-7687",
+      "cna": "VulDB",
+      "cna_org_id": "1af790b2-7ee1-4545-860a-a788eba489b5",
+      "assigner_org_id": "1af790b2-7ee1-4545-860a-a788eba489b5",
+      "nvd_source": "cna@vuldb.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "reporter",
+          "value": "limshow (VulDB User)"
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/7xxx/CVE-2026-7687.json"
+    },
+    {
+      "cve_id": "CVE-2026-7700",
+      "cna": "VulDB",
+      "cna_org_id": "1af790b2-7ee1-4545-860a-a788eba489b5",
+      "assigner_org_id": "1af790b2-7ee1-4545-860a-a788eba489b5",
+      "nvd_source": "cna@vuldb.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "finder",
+          "value": "Peyton Kennedy (Endor Labs)"
+        },
+        {
+          "lang": "en",
+          "type": "reporter",
+          "value": "wenject (VulDB User)"
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/7xxx/CVE-2026-7700.json"
+    },
+    {
+      "cve_id": "CVE-2026-7754",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/7xxx/CVE-2026-7754.json"
+    },
+    {
+      "cve_id": "CVE-2026-7755",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/7xxx/CVE-2026-7755.json"
+    },
+    {
+      "cve_id": "CVE-2026-77817",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/77xxx/CVE-2026-77817.json"
+    },
+    {
+      "cve_id": "CVE-2026-77819",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/77xxx/CVE-2026-77819.json"
+    },
+    {
+      "cve_id": "CVE-2026-7787",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/7xxx/CVE-2026-7787.json"
+    },
+    {
+      "cve_id": "CVE-2026-7803",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "finder",
+          "value": "Jacques Artelle"
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/7xxx/CVE-2026-7803.json"
+    },
+    {
+      "cve_id": "CVE-2026-78569",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/78xxx/CVE-2026-78569.json"
+    },
+    {
+      "cve_id": "CVE-2026-78571",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/78xxx/CVE-2026-78571.json"
+    },
+    {
+      "cve_id": "CVE-2026-78575",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/78xxx/CVE-2026-78575.json"
+    },
+    {
+      "cve_id": "CVE-2026-7869",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "finder",
+          "value": "Sergio Cabrera (ddlxstudio)"
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/7xxx/CVE-2026-7869.json"
+    },
+    {
+      "cve_id": "CVE-2026-7871",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/7xxx/CVE-2026-7871.json"
+    },
+    {
+      "cve_id": "CVE-2026-7872",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/7xxx/CVE-2026-7872.json"
+    },
+    {
+      "cve_id": "CVE-2026-7873",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/7xxx/CVE-2026-7873.json"
+    },
+    {
+      "cve_id": "CVE-2026-7874",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "finder",
+          "value": "Akshat Sinha (akshatgit), (Kolega.dev ) kolega-ai-dev, Christopher Lusk (north-echo)"
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/7xxx/CVE-2026-7874.json"
+    },
+    {
+      "cve_id": "CVE-2026-79723",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/79xxx/CVE-2026-79723.json"
+    },
+    {
+      "cve_id": "CVE-2026-79724",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/79xxx/CVE-2026-79724.json"
+    },
+    {
+      "cve_id": "CVE-2026-79725",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/79xxx/CVE-2026-79725.json"
+    },
+    {
+      "cve_id": "CVE-2026-79742",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/79xxx/CVE-2026-79742.json"
+    },
+    {
+      "cve_id": "CVE-2026-8056",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/8xxx/CVE-2026-8056.json"
+    },
+    {
+      "cve_id": "CVE-2026-81204",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/81xxx/CVE-2026-81204.json"
+    },
+    {
+      "cve_id": "CVE-2026-81211",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/81xxx/CVE-2026-81211.json"
+    },
+    {
+      "cve_id": "CVE-2026-81213",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/81xxx/CVE-2026-81213.json"
+    },
+    {
+      "cve_id": "CVE-2026-81265",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/81xxx/CVE-2026-81265.json"
+    },
+    {
+      "cve_id": "CVE-2026-81268",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/81xxx/CVE-2026-81268.json"
+    },
+    {
+      "cve_id": "CVE-2026-8182",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/8xxx/CVE-2026-8182.json"
+    },
+    {
+      "cve_id": "CVE-2026-8183",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "finder",
+          "value": "Sergio Cabrera (ddlxstudio)"
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/8xxx/CVE-2026-8183.json"
+    },
+    {
+      "cve_id": "CVE-2026-81940",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/81xxx/CVE-2026-81940.json"
+    },
+    {
+      "cve_id": "CVE-2026-81941",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/81xxx/CVE-2026-81941.json"
+    },
+    {
+      "cve_id": "CVE-2026-8446",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "finder",
+          "value": "CVEs reported to IBM: CVE-2026-8446 by odgrso (GMO CyberSecurity by Ierae, Inc.); CVE-2026-17626 by Thai Son Dinh (VinSOC Labs, (R&amp;D)."
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/8xxx/CVE-2026-8446.json"
+    },
+    {
+      "cve_id": "CVE-2026-8447",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "finder",
+          "value": "odgrso GMO CyberSecurity by Ierae inc, Edward-x (YLChen-007)"
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/8xxx/CVE-2026-8447.json"
+    },
+    {
+      "cve_id": "CVE-2026-8470",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "finder",
+          "value": "Kolega.dev (kolega-ai-dev)"
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/8xxx/CVE-2026-8470.json"
+    },
+    {
+      "cve_id": "CVE-2026-8476",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "finder",
+          "value": "zdi-disclosures"
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/8xxx/CVE-2026-8476.json"
+    },
+    {
+      "cve_id": "CVE-2026-8478",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/8xxx/CVE-2026-8478.json"
+    },
+    {
+      "cve_id": "CVE-2026-8481",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "finder",
+          "value": "Kim SooHyun (im-soohyun)"
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/8xxx/CVE-2026-8481.json"
+    },
+    {
+      "cve_id": "CVE-2026-84889",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/84xxx/CVE-2026-84889.json"
+    },
+    {
+      "cve_id": "CVE-2026-85025",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/85xxx/CVE-2026-85025.json"
+    },
+    {
+      "cve_id": "CVE-2026-8505",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "finder",
+          "value": "Edward-x (YLChen-007)"
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/8xxx/CVE-2026-8505.json"
+    },
+    {
+      "cve_id": "CVE-2026-8635",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "finder",
+          "value": "XlabAI (XlabAITeam)"
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/8xxx/CVE-2026-8635.json"
+    },
+    {
+      "cve_id": "CVE-2026-8859",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "finder",
+          "value": "Shawn Dong (DongShuaike)"
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/8xxx/CVE-2026-8859.json"
+    },
+    {
+      "cve_id": "CVE-2026-88962",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/88xxx/CVE-2026-88962.json"
+    },
+    {
+      "cve_id": "CVE-2026-9077",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "finder",
+          "value": "CVEs reported to IBM: CVE-2026-8446 by odgrso (GMO CyberSecurity by Ierae, Inc.); CVE-2026-17626 by Thai Son Dinh (VinSOC Labs, (R&amp;D)."
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/9xxx/CVE-2026-9077.json"
+    },
+    {
+      "cve_id": "CVE-2026-9081",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/9xxx/CVE-2026-9081.json"
+    },
+    {
+      "cve_id": "CVE-2026-90991",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/90xxx/CVE-2026-90991.json"
+    },
+    {
+      "cve_id": "CVE-2026-9103",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "finder",
+          "value": "Bugbunny (bugbunny-research) Bugbunny @bugbunny_ai bugbunny.ai"
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/9xxx/CVE-2026-9103.json"
+    },
+    {
+      "cve_id": "CVE-2026-9130",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "finder",
+          "value": "Sergio Cabrera (ddlxstudio)"
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/9xxx/CVE-2026-9130.json"
+    },
+    {
+      "cve_id": "CVE-2026-9135",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/9xxx/CVE-2026-9135.json"
+    },
+    {
+      "cve_id": "CVE-2026-9138",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/9xxx/CVE-2026-9138.json"
+    },
+    {
+      "cve_id": "CVE-2026-9186",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "finder",
+          "value": "odgrso GMO CyberSecurity by Ierae inc, Edward-x (YLChen-007)"
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/9xxx/CVE-2026-9186.json"
+    },
+    {
+      "cve_id": "CVE-2026-9196",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/9xxx/CVE-2026-9196.json"
+    },
+    {
+      "cve_id": "CVE-2026-9198",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "finder",
+          "value": "The vulnerability was reported to IBM by Harish Kolla (GitHub: Har1sh-k)."
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/9xxx/CVE-2026-9198.json"
+    },
+    {
+      "cve_id": "CVE-2026-9201",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "finder",
+          "value": "CVE-2026-9201 was reported to IBM by Harish Kolla (GitHub: Har1sh-k)."
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/9xxx/CVE-2026-9201.json"
+    },
+    {
+      "cve_id": "CVE-2026-9202",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/9xxx/CVE-2026-9202.json"
+    },
+    {
+      "cve_id": "CVE-2026-9205",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [
+        {
+          "lang": "en",
+          "type": "finder",
+          "value": "Kolega.dev (kolega-ai-dev)"
+        }
+      ],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/9xxx/CVE-2026-9205.json"
+    },
+    {
+      "cve_id": "CVE-2026-9225",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/9xxx/CVE-2026-9225.json"
+    },
+    {
+      "cve_id": "CVE-2026-93443",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/93xxx/CVE-2026-93443.json"
+    },
+    {
+      "cve_id": "CVE-2026-93445",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/93xxx/CVE-2026-93445.json"
+    },
+    {
+      "cve_id": "CVE-2026-93447",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/93xxx/CVE-2026-93447.json"
+    },
+    {
+      "cve_id": "CVE-2026-93448",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/93xxx/CVE-2026-93448.json"
+    },
+    {
+      "cve_id": "CVE-2026-93449",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/93xxx/CVE-2026-93449.json"
+    },
+    {
+      "cve_id": "CVE-2026-93674",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/93xxx/CVE-2026-93674.json"
+    },
+    {
+      "cve_id": "CVE-2026-93675",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/93xxx/CVE-2026-93675.json"
+    },
+    {
+      "cve_id": "CVE-2026-93677",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/93xxx/CVE-2026-93677.json"
+    },
+    {
+      "cve_id": "CVE-2026-93678",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/93xxx/CVE-2026-93678.json"
+    },
+    {
+      "cve_id": "CVE-2026-93679",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/93xxx/CVE-2026-93679.json"
+    },
+    {
+      "cve_id": "CVE-2026-93680",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/93xxx/CVE-2026-93680.json"
+    },
+    {
+      "cve_id": "CVE-2026-97655",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/97xxx/CVE-2026-97655.json"
+    },
+    {
+      "cve_id": "CVE-2026-97671",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/97xxx/CVE-2026-97671.json"
+    },
+    {
+      "cve_id": "CVE-2026-97673",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/97xxx/CVE-2026-97673.json"
+    },
+    {
+      "cve_id": "CVE-2026-97674",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/97xxx/CVE-2026-97674.json"
+    },
+    {
+      "cve_id": "CVE-2026-97676",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/97xxx/CVE-2026-97676.json"
+    },
+    {
+      "cve_id": "CVE-2026-97677",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/97xxx/CVE-2026-97677.json"
+    },
+    {
+      "cve_id": "CVE-2026-97678",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/97xxx/CVE-2026-97678.json"
+    },
+    {
+      "cve_id": "CVE-2026-97679",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/97xxx/CVE-2026-97679.json"
+    },
+    {
+      "cve_id": "CVE-2026-97680",
+      "cna": "ibm",
+      "cna_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "assigner_org_id": "9a959283-ebb5-44b6-b705-dcc2bbced522",
+      "nvd_source": "psirt@us.ibm.com",
+      "credits": [],
+      "source_url": "https://github.com/CVEProject/cvelistV5/blob/0c29c8c769374515e2552b41b3ee5afa21d97592/cves/2026/97xxx/CVE-2026-97680.json"
+    }
+  ],
+  "errors": []
+}

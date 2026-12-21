@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.key
+*.pem
+/check/
+/data/nvd-langflow-cves.csv
+/data/nvd-langflow-cves.json

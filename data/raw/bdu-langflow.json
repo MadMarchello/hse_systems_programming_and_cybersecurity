@@ -1,0 +1,442 @@
+{
+  "source": "https://bdu.fstec.ru/files/documents/vulxml.zip",
+  "source_last_modified": "2026-11-23T14:11:27+00:00",
+  "retrieved_at": "2026-11-24T16:11:18+00:00",
+  "source_sha256": "328c2e276f8dd423dc5aa9ab5ac4a7a3b8133c8ed77059c077eca7ddfab032e9",
+  "source_xml_entry": "export/vulxml.xml",
+  "source_record_count": 100822,
+  "source_cvss_version_labels": "https://bdu.fstec.ru/files/documents/vullist.xlsx",
+  "coverage": "exact CVE identifiers in the complete official BDU XML export",
+  "requested_cve_ids": [
+    "CVE-2024-37014",
+    "CVE-2024-42835",
+    "CVE-2024-48061",
+    "CVE-2024-7297",
+    "CVE-2024-9277",
+    "CVE-2025-3248",
+    "CVE-2025-34291",
+    "CVE-2025-57760",
+    "CVE-2025-68477",
+    "CVE-2025-68478",
+    "CVE-2026-0768",
+    "CVE-2026-0769",
+    "CVE-2026-0770",
+    "CVE-2026-0771",
+    "CVE-2026-0772",
+    "CVE-2026-10128",
+    "CVE-2026-101288",
+    "CVE-2026-10129",
+    "CVE-2026-101329",
+    "CVE-2026-101331",
+    "CVE-2026-10134",
+    "CVE-2026-10140",
+    "CVE-2026-101861",
+    "CVE-2026-102590",
+    "CVE-2026-103092",
+    "CVE-2026-103360",
+    "CVE-2026-104308",
+    "CVE-2026-104309",
+    "CVE-2026-104310",
+    "CVE-2026-104312",
+    "CVE-2026-104314",
+    "CVE-2026-104315",
+    "CVE-2026-104316",
+    "CVE-2026-104317",
+    "CVE-2026-104324",
+    "CVE-2026-104328",
+    "CVE-2026-104331",
+    "CVE-2026-104334",
+    "CVE-2026-104335",
+    "CVE-2026-104339",
+    "CVE-2026-10546",
+    "CVE-2026-10547",
+    "CVE-2026-10560",
+    "CVE-2026-10561",
+    "CVE-2026-10564",
+    "CVE-2026-105697",
+    "CVE-2026-105698",
+    "CVE-2026-105699",
+    "CVE-2026-105740",
+    "CVE-2026-105741",
+    "CVE-2026-10700",
+    "CVE-2026-107326",
+    "CVE-2026-107327",
+    "CVE-2026-107328",
+    "CVE-2026-107329",
+    "CVE-2026-107366",
+    "CVE-2026-110186",
+    "CVE-2026-110190",
+    "CVE-2026-110192",
+    "CVE-2026-110193",
+    "CVE-2026-110196",
+    "CVE-2026-110200",
+    "CVE-2026-110244",
+    "CVE-2026-110245",
+    "CVE-2026-110309",
+    "CVE-2026-12763",
+    "CVE-2026-12765",
+    "CVE-2026-12766",
+    "CVE-2026-12767",
+    "CVE-2026-12822",
+    "CVE-2026-12940",
+    "CVE-2026-12942",
+    "CVE-2026-12944",
+    "CVE-2026-12945",
+    "CVE-2026-12946",
+    "CVE-2026-13435",
+    "CVE-2026-13442",
+    "CVE-2026-13444",
+    "CVE-2026-13445",
+    "CVE-2026-13446",
+    "CVE-2026-13448",
+    "CVE-2026-14470",
+    "CVE-2026-14499",
+    "CVE-2026-17621",
+    "CVE-2026-17622",
+    "CVE-2026-17623",
+    "CVE-2026-17624",
+    "CVE-2026-17625",
+    "CVE-2026-17626",
+    "CVE-2026-17627",
+    "CVE-2026-17628",
+    "CVE-2026-17630",
+    "CVE-2026-17631",
+    "CVE-2026-17632",
+    "CVE-2026-17633",
+    "CVE-2026-18545",
+    "CVE-2026-18729",
+    "CVE-2026-18891",
+    "CVE-2026-18894",
+    "CVE-2026-18899",
+    "CVE-2026-18904",
+    "CVE-2026-19286",
+    "CVE-2026-19294",
+    "CVE-2026-19295",
+    "CVE-2026-19297",
+    "CVE-2026-19298",
+    "CVE-2026-19299",
+    "CVE-2026-19300",
+    "CVE-2026-19301",
+    "CVE-2026-19302",
+    "CVE-2026-19303",
+    "CVE-2026-19304",
+    "CVE-2026-19305",
+    "CVE-2026-19306",
+    "CVE-2026-19875",
+    "CVE-2026-21445",
+    "CVE-2026-27966",
+    "CVE-2026-33017",
+    "CVE-2026-33053",
+    "CVE-2026-33309",
+    "CVE-2026-33475",
+    "CVE-2026-33484",
+    "CVE-2026-33497",
+    "CVE-2026-3357",
+    "CVE-2026-33760",
+    "CVE-2026-33873",
+    "CVE-2026-34046",
+    "CVE-2026-42048",
+    "CVE-2026-42867",
+    "CVE-2026-48519",
+    "CVE-2026-48520",
+    "CVE-2026-51886",
+    "CVE-2026-51888",
+    "CVE-2026-55255",
+    "CVE-2026-55423",
+    "CVE-2026-55446",
+    "CVE-2026-55447",
+    "CVE-2026-55450",
+    "CVE-2026-6542",
+    "CVE-2026-6596",
+    "CVE-2026-6597",
+    "CVE-2026-6598",
+    "CVE-2026-6599",
+    "CVE-2026-6600",
+    "CVE-2026-7524",
+    "CVE-2026-7528",
+    "CVE-2026-76059",
+    "CVE-2026-7646",
+    "CVE-2026-7657",
+    "CVE-2026-7658",
+    "CVE-2026-7663",
+    "CVE-2026-7664",
+    "CVE-2026-7667",
+    "CVE-2026-7687",
+    "CVE-2026-7700",
+    "CVE-2026-7754",
+    "CVE-2026-7755",
+    "CVE-2026-77817",
+    "CVE-2026-77819",
+    "CVE-2026-7787",
+    "CVE-2026-7803",
+    "CVE-2026-78569",
+    "CVE-2026-78571",
+    "CVE-2026-78575",
+    "CVE-2026-7869",
+    "CVE-2026-7871",
+    "CVE-2026-7872",
+    "CVE-2026-7873",
+    "CVE-2026-7874",
+    "CVE-2026-79723",
+    "CVE-2026-79724",
+    "CVE-2026-79725",
+    "CVE-2026-79742",
+    "CVE-2026-8056",
+    "CVE-2026-81204",
+    "CVE-2026-81211",
+    "CVE-2026-81213",
+    "CVE-2026-81265",
+    "CVE-2026-81268",
+    "CVE-2026-8182",
+    "CVE-2026-8183",
+    "CVE-2026-81940",
+    "CVE-2026-81941",
+    "CVE-2026-8446",
+    "CVE-2026-8447",
+    "CVE-2026-8470",
+    "CVE-2026-8476",
+    "CVE-2026-8478",
+    "CVE-2026-8481",
+    "CVE-2026-84889",
+    "CVE-2026-85025",
+    "CVE-2026-8505",
+    "CVE-2026-8635",
+    "CVE-2026-8859",
+    "CVE-2026-88962",
+    "CVE-2026-9077",
+    "CVE-2026-9081",
+    "CVE-2026-90991",
+    "CVE-2026-9103",
+    "CVE-2026-9130",
+    "CVE-2026-9135",
+    "CVE-2026-9138",
+    "CVE-2026-9186",
+    "CVE-2026-9196",
+    "CVE-2026-9198",
+    "CVE-2026-9201",
+    "CVE-2026-9202",
+    "CVE-2026-9205",
+    "CVE-2026-9225",
+    "CVE-2026-93443",
+    "CVE-2026-93445",
+    "CVE-2026-93447",
+    "CVE-2026-93448",
+    "CVE-2026-93449",
+    "CVE-2026-93674",
+    "CVE-2026-93675",
+    "CVE-2026-93677",
+    "CVE-2026-93678",
+    "CVE-2026-93679",
+    "CVE-2026-93680",
+    "CVE-2026-97655",
+    "CVE-2026-97671",
+    "CVE-2026-97673",
+    "CVE-2026-97674",
+    "CVE-2026-97676",
+    "CVE-2026-97677",
+    "CVE-2026-97678",
+    "CVE-2026-97679",
+    "CVE-2026-97680"
+  ],
+  "records": [
+    {
+      "cve_id": "CVE-2025-3248",
+      "bdu_id": "BDU:2025-06683",
+      "published_bdu": "2025-06-13",
+      "cvss_bdu": 9.8,
+      "cvss_bdu_version": "3.0",
+      "cvss_bdu_vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "bdu_cvss_metrics": [
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.0",
+          "score": 9.8,
+          "vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "bdu_products": [
+        "Langflow"
+      ]
+    },
+    {
+      "cve_id": "CVE-2025-34291",
+      "bdu_id": "BDU:2026-14691",
+      "published_bdu": "2026-09-16",
+      "cvss_bdu": 8.8,
+      "cvss_bdu_version": "3.0",
+      "cvss_bdu_vector": "AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "bdu_cvss_metrics": [
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.0",
+          "score": 8.8,
+          "vector": "AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "4.0",
+          "score": 9.4,
+          "vector": "AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H"
+        }
+      ],
+      "bdu_products": [
+        "Langflow"
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-19295",
+      "bdu_id": "BDU:2026-13149",
+      "published_bdu": "2026-08-31",
+      "cvss_bdu": 9.9,
+      "cvss_bdu_version": "3.0",
+      "cvss_bdu_vector": "AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "bdu_cvss_metrics": [
+        {
+          "version": "2.0",
+          "score": 9.0,
+          "vector": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.0",
+          "score": 9.9,
+          "vector": "AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+        }
+      ],
+      "bdu_products": [
+        "Langflow OSS"
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-21445",
+      "bdu_id": "BDU:2026-05096",
+      "published_bdu": "2026-04-13",
+      "cvss_bdu": 9.1,
+      "cvss_bdu_version": "3.0",
+      "cvss_bdu_vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "bdu_cvss_metrics": [
+        {
+          "version": "2.0",
+          "score": 9.4,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:N"
+        },
+        {
+          "version": "3.0",
+          "score": 9.1,
+          "vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+        },
+        {
+          "version": "4.0",
+          "score": 8.8,
+          "vector": "AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:P"
+        }
+      ],
+      "bdu_products": [
+        "Langflow"
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-33017",
+      "bdu_id": "BDU:2026-06918",
+      "published_bdu": "2026-05-18",
+      "cvss_bdu": 9.8,
+      "cvss_bdu_version": "3.0",
+      "cvss_bdu_vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "bdu_cvss_metrics": [
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.0",
+          "score": 9.8,
+          "vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L"
+        }
+      ],
+      "bdu_products": [
+        "Langflow"
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-3357",
+      "bdu_id": "BDU:2026-05277",
+      "published_bdu": "2026-04-15",
+      "cvss_bdu": 8.8,
+      "cvss_bdu_version": "3.0",
+      "cvss_bdu_vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "bdu_cvss_metrics": [
+        {
+          "version": "2.0",
+          "score": 9.0,
+          "vector": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.0",
+          "score": 8.8,
+          "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "bdu_products": [
+        "IBM Langflow Desktop"
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-55255",
+      "bdu_id": "BDU:2026-10993",
+      "published_bdu": "2026-08-04",
+      "cvss_bdu": 8.4,
+      "cvss_bdu_version": "3.0",
+      "cvss_bdu_vector": "AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:L",
+      "bdu_cvss_metrics": [
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "vector": "AV:N/AC:H/Au:S/C:C/I:C/A:P"
+        },
+        {
+          "version": "3.0",
+          "score": 8.4,
+          "vector": "AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:L"
+        }
+      ],
+      "bdu_products": [
+        "Langflow"
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-9198",
+      "bdu_id": "BDU:2026-10244",
+      "published_bdu": "2026-07-22",
+      "cvss_bdu": 9.8,
+      "cvss_bdu_version": "3.0",
+      "cvss_bdu_vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "bdu_cvss_metrics": [
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.0",
+          "score": 9.8,
+          "vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "bdu_products": [
+        "Langflow OSS"
+      ]
+    }
+  ]
+}

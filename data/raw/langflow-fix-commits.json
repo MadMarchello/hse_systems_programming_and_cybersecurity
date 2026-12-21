@@ -1,0 +1,319 @@
+{
+  "source": "GitHub REST API: Get a commit object",
+  "repository": "langflow-ai/langflow",
+  "retrieved_date": "2026-11-24",
+  "date_basis": "Git commit committer date (UTC), not necessarily the patched release or availability date",
+  "commits": [
+    {
+      "sha": "094694d3f20c1da499f4d8dbac15c510609e3026",
+      "url": "https://github.com/langflow-ai/langflow/commit/094694d3f20c1da499f4d8dbac15c510609e3026",
+      "api_url": "https://api.github.com/repos/langflow-ai/langflow/git/commits/094694d3f20c1da499f4d8dbac15c510609e3026",
+      "cves": {
+        "CVE-2026-9205": [
+          "GHSA-jxw3-mjmx-3pqm"
+        ]
+      },
+      "committer_date": "2026-06-18T20:25:44Z",
+      "author_date": "2026-06-18T20:25:44Z",
+      "confirmed_fix_cve_ids": [
+        "CVE-2026-9205"
+      ]
+    },
+    {
+      "sha": "1641b28f33e2c47b9a0c6855922d44d1b8418b9d",
+      "url": "https://github.com/langflow-ai/langflow/commit/1641b28f33e2c47b9a0c6855922d44d1b8418b9d",
+      "api_url": "https://api.github.com/repos/langflow-ai/langflow/git/commits/1641b28f33e2c47b9a0c6855922d44d1b8418b9d",
+      "cves": {
+        "CVE-2026-7700": [
+          "GHSA-9fpm-3445-2vx4"
+        ]
+      },
+      "committer_date": "2026-07-13T19:35:18Z",
+      "author_date": "2026-07-13T19:35:18Z",
+      "confirmed_fix_cve_ids": [
+        "CVE-2026-7700"
+      ]
+    },
+    {
+      "sha": "1f39a4b9d62c9dfa1b21fa7f85e23a180c351b72",
+      "url": "https://github.com/langflow-ai/langflow/commit/1f39a4b9d62c9dfa1b21fa7f85e23a180c351b72",
+      "api_url": "https://api.github.com/repos/langflow-ai/langflow/git/commits/1f39a4b9d62c9dfa1b21fa7f85e23a180c351b72",
+      "cves": {
+        "CVE-2026-105741": [
+          "GHSA-4f6c-2vvp-gw82"
+        ]
+      },
+      "committer_date": "2026-06-30T21:09:53Z",
+      "author_date": "2026-06-30T21:09:53Z",
+      "confirmed_fix_cve_ids": [
+        "CVE-2026-105741"
+      ]
+    },
+    {
+      "sha": "2754c84aad1306f463db1c3bbb3e8ffbe85da77d",
+      "url": "https://github.com/langflow-ai/langflow/commit/2754c84aad1306f463db1c3bbb3e8ffbe85da77d",
+      "api_url": "https://api.github.com/repos/langflow-ai/langflow/git/commits/2754c84aad1306f463db1c3bbb3e8ffbe85da77d",
+      "cves": {
+        "CVE-2026-10561": [
+          "GHSA-8qpj-27x8-pwpq"
+        ]
+      },
+      "committer_date": "2026-06-19T17:29:17Z",
+      "author_date": "2026-06-19T17:29:17Z",
+      "confirmed_fix_cve_ids": [
+        "CVE-2026-10561"
+      ]
+    },
+    {
+      "sha": "2c9f498d664a3c32698b57d7c5e752625291060e",
+      "url": "https://github.com/langflow-ai/langflow/commit/2c9f498d664a3c32698b57d7c5e752625291060e",
+      "api_url": "https://api.github.com/repos/langflow-ai/langflow/git/commits/2c9f498d664a3c32698b57d7c5e752625291060e",
+      "cves": {
+        "CVE-2026-55255": [
+          "GHSA-qrpv-q767-xqq2",
+          "NVD Patch"
+        ]
+      },
+      "committer_date": "2026-04-22T17:59:29Z",
+      "author_date": "2026-04-22T17:59:29Z",
+      "confirmed_fix_cve_ids": [
+        "CVE-2026-55255"
+      ]
+    },
+    {
+      "sha": "3fed9fe1b5658f2c8656dbd73508e113a96e486a",
+      "url": "https://github.com/langflow-ai/langflow/commit/3fed9fe1b5658f2c8656dbd73508e113a96e486a",
+      "api_url": "https://api.github.com/repos/langflow-ai/langflow/git/commits/3fed9fe1b5658f2c8656dbd73508e113a96e486a",
+      "cves": {
+        "CVE-2026-21445": [
+          "GHSA-c5cp-vx83-jhqx",
+          "NVD Patch"
+        ]
+      },
+      "committer_date": "2025-12-12T03:36:29Z",
+      "author_date": "2025-12-12T03:36:29Z",
+      "confirmed_fix_cve_ids": [
+        "CVE-2026-21445"
+      ]
+    },
+    {
+      "sha": "45325f6376309a91f5017fa033a96c09c7e295e3",
+      "url": "https://github.com/langflow-ai/langflow/commit/45325f6376309a91f5017fa033a96c09c7e295e3",
+      "api_url": "https://api.github.com/repos/langflow-ai/langflow/git/commits/45325f6376309a91f5017fa033a96c09c7e295e3",
+      "cves": {
+        "CVE-2026-6598": [
+          "GHSA-9jpj-cph8-w449"
+        ]
+      },
+      "committer_date": "2026-04-02T16:13:13Z",
+      "author_date": "2026-04-02T16:13:13Z",
+      "confirmed_fix_cve_ids": []
+    },
+    {
+      "sha": "73b6612e3ef25fdae0a752d75b0fabd47328d4f0",
+      "url": "https://github.com/langflow-ai/langflow/commit/73b6612e3ef25fdae0a752d75b0fabd47328d4f0",
+      "api_url": "https://api.github.com/repos/langflow-ai/langflow/git/commits/73b6612e3ef25fdae0a752d75b0fabd47328d4f0",
+      "cves": {
+        "CVE-2026-33017": [
+          "GHSA-vwmf-pq79-vjvx",
+          "NVD Patch"
+        ]
+      },
+      "committer_date": "2026-03-13T13:44:58Z",
+      "author_date": "2026-03-13T13:44:58Z",
+      "confirmed_fix_cve_ids": [
+        "CVE-2026-33017"
+      ]
+    },
+    {
+      "sha": "94859df33acd70b2a1f816e26d68f5e89a7e5639",
+      "url": "https://github.com/langflow-ai/langflow/commit/94859df33acd70b2a1f816e26d68f5e89a7e5639",
+      "api_url": "https://api.github.com/repos/langflow-ai/langflow/git/commits/94859df33acd70b2a1f816e26d68f5e89a7e5639",
+      "cves": {
+        "CVE-2026-105741": [
+          "GHSA-4f6c-2vvp-gw82"
+        ],
+        "CVE-2026-7700": [
+          "GHSA-9fpm-3445-2vx4"
+        ]
+      },
+      "committer_date": "2026-07-14T19:46:44Z",
+      "author_date": "2026-07-14T19:46:44Z",
+      "confirmed_fix_cve_ids": [
+        "CVE-2026-105741"
+      ]
+    },
+    {
+      "sha": "b8fe970493fd5fb2e1fc71dfccc79f90b76058fa",
+      "url": "https://github.com/langflow-ai/langflow/commit/b8fe970493fd5fb2e1fc71dfccc79f90b76058fa",
+      "api_url": "https://api.github.com/repos/langflow-ai/langflow/git/commits/b8fe970493fd5fb2e1fc71dfccc79f90b76058fa",
+      "cves": {
+        "CVE-2026-105699": [
+          "GHSA-4hmc-cfm3-w43c"
+        ]
+      },
+      "committer_date": "2026-04-24T00:49:52Z",
+      "author_date": "2026-04-21T20:06:13Z",
+      "confirmed_fix_cve_ids": [
+        "CVE-2026-105699"
+      ]
+    },
+    {
+      "sha": "c188ec113c9ca46154ad01d0eded1754cc6bef97",
+      "url": "https://github.com/langflow-ai/langflow/commit/c188ec113c9ca46154ad01d0eded1754cc6bef97",
+      "api_url": "https://api.github.com/repos/langflow-ai/langflow/git/commits/c188ec113c9ca46154ad01d0eded1754cc6bef97",
+      "cves": {
+        "CVE-2025-57760": [
+          "GHSA-4gv9-mp8m-592r",
+          "NVD Patch",
+          "PYSEC-2025-243 FIX"
+        ]
+      },
+      "committer_date": "2025-08-14T20:29:35Z",
+      "author_date": "2025-08-14T20:29:35Z",
+      "confirmed_fix_cve_ids": [
+        "CVE-2025-57760"
+      ]
+    },
+    {
+      "sha": "cb6f7508dda83ead9c3e4417e96e4b5bd9a260c3",
+      "url": "https://github.com/langflow-ai/langflow/commit/cb6f7508dda83ead9c3e4417e96e4b5bd9a260c3",
+      "api_url": "https://api.github.com/repos/langflow-ai/langflow/git/commits/cb6f7508dda83ead9c3e4417e96e4b5bd9a260c3",
+      "cves": {
+        "CVE-2026-8505": [
+          "GHSA-cf6m-vc3m-7cgm"
+        ]
+      },
+      "committer_date": "2026-04-22T22:00:56Z",
+      "author_date": "2026-04-22T22:00:56Z",
+      "confirmed_fix_cve_ids": [
+        "CVE-2026-8505"
+      ]
+    },
+    {
+      "sha": "d8c6480daa17b2f2af0b5470cdf5c3d28dc9e508",
+      "url": "https://github.com/langflow-ai/langflow/commit/d8c6480daa17b2f2af0b5470cdf5c3d28dc9e508",
+      "api_url": "https://api.github.com/repos/langflow-ai/langflow/git/commits/d8c6480daa17b2f2af0b5470cdf5c3d28dc9e508",
+      "cves": {
+        "CVE-2026-27966": [
+          "GHSA-3645-fxcv-hqr4",
+          "NVD Patch"
+        ]
+      },
+      "committer_date": "2026-02-18T15:21:49Z",
+      "author_date": "2026-02-18T15:21:49Z",
+      "confirmed_fix_cve_ids": [
+        "CVE-2026-27966"
+      ]
+    },
+    {
+      "sha": "e7c33dbaade20b5295c7fa26bf83cc1ff68fba02",
+      "url": "https://github.com/langflow-ai/langflow/commit/e7c33dbaade20b5295c7fa26bf83cc1ff68fba02",
+      "api_url": "https://api.github.com/repos/langflow-ai/langflow/git/commits/e7c33dbaade20b5295c7fa26bf83cc1ff68fba02",
+      "cves": {
+        "CVE-2026-51886": [
+          "GHSA-w584-2h2r-2hvf"
+        ],
+        "CVE-2026-7873": [
+          "GHSA-v798-mcc6-2m3m"
+        ]
+      },
+      "committer_date": "2026-06-18T20:26:43Z",
+      "author_date": "2026-06-18T20:26:43Z",
+      "confirmed_fix_cve_ids": [
+        "CVE-2026-51886",
+        "CVE-2026-7873"
+      ]
+    },
+    {
+      "sha": "eba285edf1dd4a33bf23a9cb8113c991fcdf3d1d",
+      "url": "https://github.com/langflow-ai/langflow/commit/eba285edf1dd4a33bf23a9cb8113c991fcdf3d1d",
+      "api_url": "https://api.github.com/repos/langflow-ai/langflow/git/commits/eba285edf1dd4a33bf23a9cb8113c991fcdf3d1d",
+      "cves": {
+        "CVE-2026-105697": [
+          "GHSA-w794-rj3p-xv45"
+        ]
+      },
+      "committer_date": "2026-07-14T17:48:54Z",
+      "author_date": "2026-07-14T17:48:54Z",
+      "confirmed_fix_cve_ids": [
+        "CVE-2026-105697"
+      ]
+    },
+    {
+      "sha": "efbc4a16e639409d938a4883463d27ef0bc637a0",
+      "url": "https://github.com/langflow-ai/langflow/commit/efbc4a16e639409d938a4883463d27ef0bc637a0",
+      "api_url": "https://api.github.com/repos/langflow-ai/langflow/git/commits/efbc4a16e639409d938a4883463d27ef0bc637a0",
+      "cves": {
+        "CVE-2026-105697": [
+          "GHSA-w794-rj3p-xv45"
+        ]
+      },
+      "committer_date": "2026-03-27T02:42:00Z",
+      "author_date": "2026-03-27T02:42:00Z",
+      "confirmed_fix_cve_ids": [
+        "CVE-2026-105697"
+      ]
+    },
+    {
+      "sha": "f0fd436fe9829192ee550e6cb46961a01dd37032",
+      "url": "https://github.com/langflow-ai/langflow/commit/f0fd436fe9829192ee550e6cb46961a01dd37032",
+      "api_url": "https://api.github.com/repos/langflow-ai/langflow/git/commits/f0fd436fe9829192ee550e6cb46961a01dd37032",
+      "cves": {
+        "CVE-2026-105699": [
+          "GHSA-4hmc-cfm3-w43c"
+        ]
+      },
+      "committer_date": "2026-04-21T20:06:13Z",
+      "author_date": "2026-04-21T20:06:13Z",
+      "confirmed_fix_cve_ids": [
+        "CVE-2026-105699"
+      ]
+    },
+    {
+      "sha": "faac4db133de32fcb6d483fa9ff52f40ce42bdc0",
+      "url": "https://github.com/langflow-ai/langflow/commit/faac4db133de32fcb6d483fa9ff52f40ce42bdc0",
+      "api_url": "https://api.github.com/repos/langflow-ai/langflow/git/commits/faac4db133de32fcb6d483fa9ff52f40ce42bdc0",
+      "cves": {
+        "CVE-2025-3248": [
+          "GHSA-rvqx-wpfh-mfx7"
+        ]
+      },
+      "committer_date": "2025-03-05T17:04:03Z",
+      "author_date": "2025-03-05T17:04:03Z",
+      "confirmed_fix_cve_ids": [
+        "CVE-2025-3248"
+      ]
+    },
+    {
+      "sha": "fb3d6ec90b1e4d52eaa40915a64b1f86b6542f55",
+      "url": "https://github.com/langflow-ai/langflow/commit/fb3d6ec90b1e4d52eaa40915a64b1f86b6542f55",
+      "api_url": "https://api.github.com/repos/langflow-ai/langflow/git/commits/fb3d6ec90b1e4d52eaa40915a64b1f86b6542f55",
+      "cves": {
+        "CVE-2026-105698": [
+          "GHSA-gh98-4phw-6fmw"
+        ]
+      },
+      "committer_date": "2026-05-27T17:36:39Z",
+      "author_date": "2026-05-27T17:36:39Z",
+      "confirmed_fix_cve_ids": [
+        "CVE-2026-105698"
+      ]
+    },
+    {
+      "sha": "fdc1b3b1448ff3317d73d3e769a6c4a1717f74d7",
+      "url": "https://github.com/langflow-ai/langflow/commit/fdc1b3b1448ff3317d73d3e769a6c4a1717f74d7",
+      "api_url": "https://api.github.com/repos/langflow-ai/langflow/git/commits/fdc1b3b1448ff3317d73d3e769a6c4a1717f74d7",
+      "cves": {
+        "CVE-2026-33053": [
+          "GHSA-rf6x-r45m-xv3w"
+        ]
+      },
+      "committer_date": "2026-01-05T19:07:01Z",
+      "author_date": "2026-01-05T19:07:01Z",
+      "confirmed_fix_cve_ids": [
+        "CVE-2026-33053"
+      ]
+    }
+  ]
+}

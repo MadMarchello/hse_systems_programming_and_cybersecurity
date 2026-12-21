@@ -1,0 +1,1425 @@
+{
+  "source": "https://www.ibm.com/support/pages/security-bulletins",
+  "retrieved_date": "2026-11-24",
+  "checked_bulletin_count": 73,
+  "candidate_bulletin_count": 73,
+  "method": "CVE ID confirmed in the IBM bulletin. Product-specific affected range and recommended upgrade extracted from the Langflow OSS bulletin entries.",
+  "records": [
+    {
+      "cve_id": "CVE-2026-10128",
+      "fixed_versions": [
+        "1.11.0"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7282648",
+      "affected": "1.0.0 – 1.10.3"
+    },
+    {
+      "cve_id": "CVE-2026-101288",
+      "fixed_versions": [
+        "1.12.4"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7293015",
+      "affected": "1.0.0 – 1.12.3"
+    },
+    {
+      "cve_id": "CVE-2026-10129",
+      "fixed_versions": [
+        "1.10.0"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7277561",
+      "affected": "1.0.0 – 1.9.3"
+    },
+    {
+      "cve_id": "CVE-2026-101329",
+      "fixed_versions": [
+        "1.12.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7290694",
+      "affected": "1.0.0 – 1.12.2"
+    },
+    {
+      "cve_id": "CVE-2026-101331",
+      "fixed_versions": [
+        "1.12.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7290694",
+      "affected": "1.0.0 – 1.12.2"
+    },
+    {
+      "cve_id": "CVE-2026-10134",
+      "fixed_versions": [
+        "1.10.0"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7277559",
+      "affected": "1.0.0 – 1.9.3"
+    },
+    {
+      "cve_id": "CVE-2026-10140",
+      "fixed_versions": [
+        "1.10.1"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7278209",
+      "affected": "1.0.0 – 1.10.0"
+    },
+    {
+      "cve_id": "CVE-2026-102590",
+      "fixed_versions": [
+        "1.12.4"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7293015",
+      "affected": "1.0.0 – 1.12.3"
+    },
+    {
+      "cve_id": "CVE-2026-103092",
+      "fixed_versions": [
+        "1.12.4"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7293015",
+      "affected": "1.0.0 – 1.12.3"
+    },
+    {
+      "cve_id": "CVE-2026-103360",
+      "fixed_versions": [
+        "1.12.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7290694",
+      "affected": "1.0.0 – 1.12.2"
+    },
+    {
+      "cve_id": "CVE-2026-104308",
+      "fixed_versions": [
+        "1.12.4"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7293015",
+      "affected": "1.0.0 – 1.12.3"
+    },
+    {
+      "cve_id": "CVE-2026-104309",
+      "fixed_versions": [
+        "1.12.4"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7293015",
+      "affected": "1.0.0 – 1.12.3"
+    },
+    {
+      "cve_id": "CVE-2026-104310",
+      "fixed_versions": [
+        "1.12.4"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7293015",
+      "affected": "1.0.0 – 1.12.3"
+    },
+    {
+      "cve_id": "CVE-2026-104312",
+      "fixed_versions": [
+        "1.12.4"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7293015",
+      "affected": "1.0.0 – 1.12.3"
+    },
+    {
+      "cve_id": "CVE-2026-104314",
+      "fixed_versions": [
+        "1.12.4"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7293015",
+      "affected": "1.0.0 – 1.12.3"
+    },
+    {
+      "cve_id": "CVE-2026-104315",
+      "fixed_versions": [
+        "1.12.4"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7293015",
+      "affected": "1.0.0 – 1.12.3"
+    },
+    {
+      "cve_id": "CVE-2026-104316",
+      "fixed_versions": [
+        "1.12.4"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7293015",
+      "affected": "1.0.0 – 1.12.3"
+    },
+    {
+      "cve_id": "CVE-2026-104317",
+      "fixed_versions": [
+        "1.12.4"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7293015",
+      "affected": "1.0.0 – 1.12.3"
+    },
+    {
+      "cve_id": "CVE-2026-104324",
+      "fixed_versions": [
+        "1.12.4"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7293015",
+      "affected": "1.0.0 – 1.12.3"
+    },
+    {
+      "cve_id": "CVE-2026-104328",
+      "fixed_versions": [
+        "1.12.4"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7293015",
+      "affected": "1.0.0 – 1.12.3"
+    },
+    {
+      "cve_id": "CVE-2026-104331",
+      "fixed_versions": [
+        "1.12.4"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7293015",
+      "affected": "1.0.0 – 1.12.3"
+    },
+    {
+      "cve_id": "CVE-2026-104334",
+      "fixed_versions": [
+        "1.12.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7290694",
+      "affected": "1.0.0 – 1.12.2"
+    },
+    {
+      "cve_id": "CVE-2026-104335",
+      "fixed_versions": [
+        "1.12.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7290694",
+      "affected": "1.0.0 – 1.12.2"
+    },
+    {
+      "cve_id": "CVE-2026-104339",
+      "fixed_versions": [
+        "1.12.4"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7293015",
+      "affected": "1.0.0 – 1.12.3"
+    },
+    {
+      "cve_id": "CVE-2026-10546",
+      "fixed_versions": [
+        "1.10.0"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7277560",
+      "affected": "1.0.0 – 1.9.3"
+    },
+    {
+      "cve_id": "CVE-2026-10547",
+      "fixed_versions": [
+        "1.11.0"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7282647",
+      "affected": "1.0.0 – 1.10.3"
+    },
+    {
+      "cve_id": "CVE-2026-10560",
+      "fixed_versions": [
+        "1.10.0"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7277996",
+      "affected": "1.0.0 – 1.9.6"
+    },
+    {
+      "cve_id": "CVE-2026-10561",
+      "fixed_versions": [
+        "1.9.4"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7277242",
+      "affected": "1.0.0 – 1.9.3"
+    },
+    {
+      "cve_id": "CVE-2026-10564",
+      "fixed_versions": [
+        "1.10.0"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7277995",
+      "affected": "1.0.0 – 1.9.6"
+    },
+    {
+      "cve_id": "CVE-2026-10700",
+      "fixed_versions": [
+        "1.9.0"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7279675",
+      "affected": "1.0.0 – 1.8.4"
+    },
+    {
+      "cve_id": "CVE-2026-107326",
+      "fixed_versions": [
+        "1.12.5"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7293016",
+      "affected": "1.0.0 – 1.12.4"
+    },
+    {
+      "cve_id": "CVE-2026-107327",
+      "fixed_versions": [
+        "1.12.5"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7293016",
+      "affected": "1.0.0 – 1.12.4"
+    },
+    {
+      "cve_id": "CVE-2026-107328",
+      "fixed_versions": [
+        "1.12.5"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7293016",
+      "affected": "1.0.0 – 1.12.4"
+    },
+    {
+      "cve_id": "CVE-2026-107329",
+      "fixed_versions": [
+        "1.12.5"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7293016",
+      "affected": "1.0.0 – 1.12.4"
+    },
+    {
+      "cve_id": "CVE-2026-107366",
+      "fixed_versions": [
+        "1.12.5"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7293016",
+      "affected": "1.0.0 – 1.12.4"
+    },
+    {
+      "cve_id": "CVE-2026-110186",
+      "fixed_versions": [
+        "1.13.0"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7294467",
+      "affected": "1.0.0 – 1.12.8"
+    },
+    {
+      "cve_id": "CVE-2026-110190",
+      "fixed_versions": [
+        "1.12.5"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7293016",
+      "affected": "1.0.0 – 1.12.4"
+    },
+    {
+      "cve_id": "CVE-2026-110192",
+      "fixed_versions": [
+        "1.13.0"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7294467",
+      "affected": "1.0.0 – 1.12.8"
+    },
+    {
+      "cve_id": "CVE-2026-110193",
+      "fixed_versions": [
+        "1.13.0"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7294467",
+      "affected": "1.0.0 – 1.12.8"
+    },
+    {
+      "cve_id": "CVE-2026-110196",
+      "fixed_versions": [
+        "1.12.5"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7293016",
+      "affected": "1.0.0 – 1.12.4"
+    },
+    {
+      "cve_id": "CVE-2026-110200",
+      "fixed_versions": [
+        "1.12.5"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7293016",
+      "affected": "1.0.0 – 1.12.4"
+    },
+    {
+      "cve_id": "CVE-2026-110244",
+      "fixed_versions": [
+        "1.12.5"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7293016",
+      "affected": "1.0.0 – 1.12.4"
+    },
+    {
+      "cve_id": "CVE-2026-110245",
+      "fixed_versions": [
+        "1.12.5"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7293016",
+      "affected": "1.0.0 – 1.12.4"
+    },
+    {
+      "cve_id": "CVE-2026-110309",
+      "fixed_versions": [
+        "1.12.5"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7293016",
+      "affected": "1.0.0 – 1.12.4"
+    },
+    {
+      "cve_id": "CVE-2026-12763",
+      "fixed_versions": [
+        "1.11.6"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7286662",
+      "affected": "1.0.0 – 1.11.5"
+    },
+    {
+      "cve_id": "CVE-2026-12765",
+      "fixed_versions": [
+        "1.10.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7285644",
+      "affected": "1.0.0 – 1.10.2"
+    },
+    {
+      "cve_id": "CVE-2026-12766",
+      "fixed_versions": [
+        "1.11.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7285639",
+      "affected": "1.0.0 – 1.11.2"
+    },
+    {
+      "cve_id": "CVE-2026-12767",
+      "fixed_versions": [
+        "1.11.6"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7286665",
+      "affected": "1.0.0 – 1.11.5"
+    },
+    {
+      "cve_id": "CVE-2026-12940",
+      "fixed_versions": [
+        "1.10.2"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7279995",
+      "affected": "1.0.0 – 1.10.1"
+    },
+    {
+      "cve_id": "CVE-2026-12942",
+      "fixed_versions": [
+        "1.10.2"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7279993",
+      "affected": "1.0.0 – 1.10.1"
+    },
+    {
+      "cve_id": "CVE-2026-12944",
+      "fixed_versions": [
+        "1.10.1"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7278919",
+      "affected": "1.0.0 – 1.10.0"
+    },
+    {
+      "cve_id": "CVE-2026-12945",
+      "fixed_versions": [
+        "1.10.2"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7279994",
+      "affected": "1.0.0 – 1.10.1"
+    },
+    {
+      "cve_id": "CVE-2026-12946",
+      "fixed_versions": [
+        "1.10.1"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7278928",
+      "affected": "1.0.0 – 1.10.0"
+    },
+    {
+      "cve_id": "CVE-2026-13435",
+      "fixed_versions": [
+        "1.10.2"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7279987",
+      "affected": "1.0.0 – 1.10.1"
+    },
+    {
+      "cve_id": "CVE-2026-13442",
+      "fixed_versions": [
+        "1.10.2"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7279988",
+      "affected": "1.0.0 – 1.10.1"
+    },
+    {
+      "cve_id": "CVE-2026-13444",
+      "fixed_versions": [
+        "1.10.2"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7279989",
+      "affected": "1.0.0 – 1.10.1"
+    },
+    {
+      "cve_id": "CVE-2026-13445",
+      "fixed_versions": [
+        "1.10.2"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7279990",
+      "affected": "1.0.0 – 1.10.1"
+    },
+    {
+      "cve_id": "CVE-2026-13446",
+      "fixed_versions": [
+        "1.10.2"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7279991",
+      "affected": "1.0.0 – 1.10.1"
+    },
+    {
+      "cve_id": "CVE-2026-13448",
+      "fixed_versions": [
+        "1.10.2"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7279997",
+      "affected": "1.0.0 – 1.10.1"
+    },
+    {
+      "cve_id": "CVE-2026-14470",
+      "fixed_versions": [
+        "1.10.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7286293",
+      "affected": "1.0.0 – 1.10.2"
+    },
+    {
+      "cve_id": "CVE-2026-14499",
+      "fixed_versions": [
+        "1.10.2"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7279996",
+      "affected": "1.0.0 – 1.10.1"
+    },
+    {
+      "cve_id": "CVE-2026-17621",
+      "fixed_versions": [
+        "1.10.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7286293",
+      "affected": "1.0.0 – 1.10.2"
+    },
+    {
+      "cve_id": "CVE-2026-17622",
+      "fixed_versions": [
+        "1.10.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7286293",
+      "affected": "1.0.0 – 1.10.2"
+    },
+    {
+      "cve_id": "CVE-2026-17623",
+      "fixed_versions": [
+        "1.11.0"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7282147",
+      "affected": "1.0.0 – 1.10.3"
+    },
+    {
+      "cve_id": "CVE-2026-17624",
+      "fixed_versions": [
+        "1.11.0"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7282646",
+      "affected": "1.0.0 – 1.10.3"
+    },
+    {
+      "cve_id": "CVE-2026-17625",
+      "fixed_versions": [
+        "1.11.0"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7282147",
+      "affected": "1.0.0 – 1.10.3"
+    },
+    {
+      "cve_id": "CVE-2026-17626",
+      "fixed_versions": [
+        "1.11.0"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7282147",
+      "affected": "1.0.0 – 1.10.3"
+    },
+    {
+      "cve_id": "CVE-2026-17627",
+      "fixed_versions": [
+        "1.10.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7286294",
+      "affected": "1.0.0 – 1.10.2"
+    },
+    {
+      "cve_id": "CVE-2026-17628",
+      "fixed_versions": [
+        "1.10.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7286684",
+      "affected": "1.0.0 – 1.10.2"
+    },
+    {
+      "cve_id": "CVE-2026-17630",
+      "fixed_versions": [
+        "1.11.0"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7282147",
+      "affected": "1.0.0 – 1.10.3"
+    },
+    {
+      "cve_id": "CVE-2026-17631",
+      "fixed_versions": [
+        "1.10.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7285644",
+      "affected": "1.0.0 – 1.10.2"
+    },
+    {
+      "cve_id": "CVE-2026-17632",
+      "fixed_versions": [
+        "1.11.0"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7282646",
+      "affected": "1.0.0 – 1.10.3"
+    },
+    {
+      "cve_id": "CVE-2026-17633",
+      "fixed_versions": [
+        "1.11.0"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7282646",
+      "affected": "1.0.0 – 1.10.3"
+    },
+    {
+      "cve_id": "CVE-2026-18545",
+      "fixed_versions": [
+        "1.11.2"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7284579",
+      "affected": "1.0.0 – 1.11.1"
+    },
+    {
+      "cve_id": "CVE-2026-18729",
+      "fixed_versions": [
+        "1.11.2"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7284733",
+      "affected": "1.0.0 – 1.11.1"
+    },
+    {
+      "cve_id": "CVE-2026-18891",
+      "fixed_versions": [
+        "1.11.2"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7284579",
+      "affected": "1.0.0 – 1.11.1"
+    },
+    {
+      "cve_id": "CVE-2026-18894",
+      "fixed_versions": [
+        "1.12.5"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7293016",
+      "affected": "1.0.0 – 1.12.4"
+    },
+    {
+      "cve_id": "CVE-2026-18899",
+      "fixed_versions": [
+        "1.11.2"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7284579",
+      "affected": "1.0.0 – 1.11.1"
+    },
+    {
+      "cve_id": "CVE-2026-18904",
+      "fixed_versions": [
+        "1.11.2"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7284579",
+      "affected": "1.0.0 – 1.11.1"
+    },
+    {
+      "cve_id": "CVE-2026-19286",
+      "fixed_versions": [
+        "1.11.2"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7284733",
+      "affected": "1.0.0 – 1.11.1"
+    },
+    {
+      "cve_id": "CVE-2026-19294",
+      "fixed_versions": [
+        "1.11.2"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7284579",
+      "affected": "1.0.0 – 1.11.1"
+    },
+    {
+      "cve_id": "CVE-2026-19295",
+      "fixed_versions": [
+        "1.11.2"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7284733",
+      "affected": "1.0.0 – 1.11.1"
+    },
+    {
+      "cve_id": "CVE-2026-19297",
+      "fixed_versions": [
+        "1.10.0"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7283558",
+      "affected": "1.0.0 – 1.9.6"
+    },
+    {
+      "cve_id": "CVE-2026-19298",
+      "fixed_versions": [
+        "1.11.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7285640",
+      "affected": "1.0.0 – 1.11.2"
+    },
+    {
+      "cve_id": "CVE-2026-19299",
+      "fixed_versions": [
+        "1.11.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7285641",
+      "affected": "1.0.0 – 1.11.2"
+    },
+    {
+      "cve_id": "CVE-2026-19300",
+      "fixed_versions": [
+        "1.11.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7285642",
+      "affected": "1.0.0 – 1.11.2"
+    },
+    {
+      "cve_id": "CVE-2026-19301",
+      "fixed_versions": [
+        "1.11.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7285639",
+      "affected": "1.0.0 – 1.11.2"
+    },
+    {
+      "cve_id": "CVE-2026-19302",
+      "fixed_versions": [
+        "1.11.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7285641",
+      "affected": "1.0.0 – 1.11.2"
+    },
+    {
+      "cve_id": "CVE-2026-19303",
+      "fixed_versions": [
+        "1.11.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7285643",
+      "affected": "1.0.0 – 1.11.2"
+    },
+    {
+      "cve_id": "CVE-2026-19304",
+      "fixed_versions": [
+        "1.11.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7285639",
+      "affected": "1.0.0 – 1.11.2"
+    },
+    {
+      "cve_id": "CVE-2026-19305",
+      "fixed_versions": [
+        "1.11.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7285639",
+      "affected": "1.0.0 – 1.11.2"
+    },
+    {
+      "cve_id": "CVE-2026-19306",
+      "fixed_versions": [
+        "1.11.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7285641",
+      "affected": "1.0.0 – 1.11.2"
+    },
+    {
+      "cve_id": "CVE-2026-19875",
+      "fixed_versions": [
+        "1.10.1"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7283810",
+      "affected": "1.0.0 – 1.10.0"
+    },
+    {
+      "cve_id": "CVE-2026-6542",
+      "fixed_versions": [
+        "1.9.0"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7270886",
+      "affected": "1.0.0 – 1.8.4"
+    },
+    {
+      "cve_id": "CVE-2026-7524",
+      "fixed_versions": [
+        "1.9.2"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7273426",
+      "affected": "1.0.0 – 1.9.1"
+    },
+    {
+      "cve_id": "CVE-2026-7528",
+      "fixed_versions": [
+        "1.9.2"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7273427",
+      "affected": "1.0.0 – 1.9.0"
+    },
+    {
+      "cve_id": "CVE-2026-76059",
+      "fixed_versions": [
+        "1.11.6"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7286666",
+      "affected": "1.0.0 – 1.11.5"
+    },
+    {
+      "cve_id": "CVE-2026-7646",
+      "fixed_versions": [
+        "1.11.0"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7282147",
+      "affected": "1.0.0 – 1.10.3"
+    },
+    {
+      "cve_id": "CVE-2026-7657",
+      "fixed_versions": [
+        "1.11.0"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7282650",
+      "affected": "1.0.0 – 1.10.3"
+    },
+    {
+      "cve_id": "CVE-2026-7658",
+      "fixed_versions": [
+        "1.11.0"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7282647",
+      "affected": "1.0.0 – 1.10.3"
+    },
+    {
+      "cve_id": "CVE-2026-7663",
+      "fixed_versions": [
+        "1.10.0"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7277570",
+      "affected": "1.0.0 – 1.9.6"
+    },
+    {
+      "cve_id": "CVE-2026-7664",
+      "fixed_versions": [
+        "1.9.1"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7277243",
+      "affected": "1.0.0 – 1.8.4"
+    },
+    {
+      "cve_id": "CVE-2026-7667",
+      "fixed_versions": [
+        "1.10.1"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7278931",
+      "affected": "1.0.0 – 1.10.0"
+    },
+    {
+      "cve_id": "CVE-2026-7754",
+      "fixed_versions": [
+        "1.10.1"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7278930",
+      "affected": "1.0.0 – 1.10.0"
+    },
+    {
+      "cve_id": "CVE-2026-7755",
+      "fixed_versions": [
+        "1.10.1"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7278932",
+      "affected": "1.0.0 – 1.10.0"
+    },
+    {
+      "cve_id": "CVE-2026-77817",
+      "fixed_versions": [
+        "1.12.5"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7293016",
+      "affected": "1.0.0 – 1.12.4"
+    },
+    {
+      "cve_id": "CVE-2026-77819",
+      "fixed_versions": [
+        "1.12.4"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7293015",
+      "affected": "1.0.0 – 1.12.3"
+    },
+    {
+      "cve_id": "CVE-2026-7787",
+      "fixed_versions": [
+        "1.9.2"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7275453",
+      "affected": "1.0.0 – 1.9.1"
+    },
+    {
+      "cve_id": "CVE-2026-7803",
+      "fixed_versions": [
+        "1.10.1"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7278445",
+      "affected": "1.0.0 – 1.10.0"
+    },
+    {
+      "cve_id": "CVE-2026-78569",
+      "fixed_versions": [
+        "1.11.6"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7286666",
+      "affected": "1.0.0 – 1.11.5"
+    },
+    {
+      "cve_id": "CVE-2026-78571",
+      "fixed_versions": [
+        "1.11.6"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7286666",
+      "affected": "1.0.0 – 1.11.5"
+    },
+    {
+      "cve_id": "CVE-2026-78575",
+      "fixed_versions": [
+        "1.11.6"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7286666",
+      "affected": "1.0.0 – 1.11.5"
+    },
+    {
+      "cve_id": "CVE-2026-7869",
+      "fixed_versions": [
+        "1.11.0"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7282647",
+      "affected": "1.0.0 – 1.10.3"
+    },
+    {
+      "cve_id": "CVE-2026-7871",
+      "fixed_versions": [
+        "1.10.1"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7278443",
+      "affected": "1.0.0 – 1.10.0"
+    },
+    {
+      "cve_id": "CVE-2026-7872",
+      "fixed_versions": [
+        "1.10.1"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7278934",
+      "affected": "1.0.0 – 1.10.0"
+    },
+    {
+      "cve_id": "CVE-2026-7873",
+      "fixed_versions": [
+        "1.10.1"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7278441",
+      "affected": "1.0.0 – 1.10.0"
+    },
+    {
+      "cve_id": "CVE-2026-7874",
+      "fixed_versions": [
+        "1.10.1"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7278447",
+      "affected": "1.0.0 – 1.10.0"
+    },
+    {
+      "cve_id": "CVE-2026-79723",
+      "fixed_versions": [
+        "1.11.6"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7286665",
+      "affected": "1.0.0 – 1.11.5"
+    },
+    {
+      "cve_id": "CVE-2026-79724",
+      "fixed_versions": [
+        "1.11.6"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7286666",
+      "affected": "1.0.0 – 1.11.5"
+    },
+    {
+      "cve_id": "CVE-2026-79725",
+      "fixed_versions": [
+        "1.11.6"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7286657",
+      "affected": "1.0.0 – 1.11.5"
+    },
+    {
+      "cve_id": "CVE-2026-79742",
+      "fixed_versions": [
+        "1.11.6"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7286666",
+      "affected": "1.0.0 – 1.11.5"
+    },
+    {
+      "cve_id": "CVE-2026-8056",
+      "fixed_versions": [
+        "1.10.1"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7278933",
+      "affected": "1.0.0 – 1.10.0"
+    },
+    {
+      "cve_id": "CVE-2026-81204",
+      "fixed_versions": [
+        "1.11.6"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7286666",
+      "affected": "1.0.0 – 1.11.5"
+    },
+    {
+      "cve_id": "CVE-2026-81211",
+      "fixed_versions": [
+        "1.11.6"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7286666",
+      "affected": "1.0.0 – 1.11.5"
+    },
+    {
+      "cve_id": "CVE-2026-81213",
+      "fixed_versions": [
+        "1.11.6"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7286665",
+      "affected": "1.0.0 – 1.11.5"
+    },
+    {
+      "cve_id": "CVE-2026-81265",
+      "fixed_versions": [
+        "1.11.6"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7286665",
+      "affected": "1.0.0 – 1.11.5"
+    },
+    {
+      "cve_id": "CVE-2026-81268",
+      "fixed_versions": [
+        "1.11.6"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7286662",
+      "affected": "1.0.0 – 1.11.5"
+    },
+    {
+      "cve_id": "CVE-2026-8182",
+      "fixed_versions": [
+        "1.11.0"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7282646",
+      "affected": "1.0.0 – 1.10.3"
+    },
+    {
+      "cve_id": "CVE-2026-8183",
+      "fixed_versions": [
+        "1.11.0"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7282647",
+      "affected": "1.0.0 – 1.10.3"
+    },
+    {
+      "cve_id": "CVE-2026-81940",
+      "fixed_versions": [
+        "1.11.6"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7286666",
+      "affected": "1.0.0 – 1.11.5"
+    },
+    {
+      "cve_id": "CVE-2026-81941",
+      "fixed_versions": [
+        "1.11.6"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7286666",
+      "affected": "1.0.0 – 1.11.5"
+    },
+    {
+      "cve_id": "CVE-2026-8446",
+      "fixed_versions": [
+        "1.11.0"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7282147",
+      "affected": "1.0.0 – 1.10.3"
+    },
+    {
+      "cve_id": "CVE-2026-8447",
+      "fixed_versions": [
+        "1.11.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7285646",
+      "affected": "1.0.0 – 1.11.2"
+    },
+    {
+      "cve_id": "CVE-2026-8470",
+      "fixed_versions": [
+        "1.11.0"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7282648",
+      "affected": "1.0.0 – 1.10.3"
+    },
+    {
+      "cve_id": "CVE-2026-8476",
+      "fixed_versions": [
+        "1.10.1"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7278922",
+      "affected": "1.0.0 – 1.10.0"
+    },
+    {
+      "cve_id": "CVE-2026-8478",
+      "fixed_versions": [
+        "1.11.0"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7282646",
+      "affected": "1.0.0 – 1.10.3"
+    },
+    {
+      "cve_id": "CVE-2026-8481",
+      "fixed_versions": [
+        "1.10.1"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7278923",
+      "affected": "1.0.0 – 1.10.0"
+    },
+    {
+      "cve_id": "CVE-2026-84889",
+      "fixed_versions": [
+        "1.11.0"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7286656",
+      "affected": "1.0.0 – 1.10.3"
+    },
+    {
+      "cve_id": "CVE-2026-85025",
+      "fixed_versions": [
+        "1.11.6"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7286666",
+      "affected": "1.0.0 – 1.11.5"
+    },
+    {
+      "cve_id": "CVE-2026-8505",
+      "fixed_versions": [
+        "1.10.1"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7278921",
+      "affected": "1.0.0 – 1.10.0"
+    },
+    {
+      "cve_id": "CVE-2026-8635",
+      "fixed_versions": [
+        "1.10.1"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7278925",
+      "affected": "1.0.0 – 1.10.0"
+    },
+    {
+      "cve_id": "CVE-2026-8859",
+      "fixed_versions": [
+        "1.10.1"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7278924",
+      "affected": "1.0.0 – 1.10.0"
+    },
+    {
+      "cve_id": "CVE-2026-88962",
+      "fixed_versions": [
+        "1.12.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7290694",
+      "affected": "1.0.0 – 1.12.2"
+    },
+    {
+      "cve_id": "CVE-2026-9077",
+      "fixed_versions": [
+        "1.11.0"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7282147",
+      "affected": "1.0.0 – 1.10.3"
+    },
+    {
+      "cve_id": "CVE-2026-9081",
+      "fixed_versions": [
+        "1.11.0"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7282650",
+      "affected": "1.0.0 – 1.10.3"
+    },
+    {
+      "cve_id": "CVE-2026-90991",
+      "fixed_versions": [
+        "1.12.5"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7293016",
+      "affected": "1.0.0 – 1.12.4"
+    },
+    {
+      "cve_id": "CVE-2026-9103",
+      "fixed_versions": [
+        "1.10.1"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7278926",
+      "affected": "1.0.0 – 1.10.0"
+    },
+    {
+      "cve_id": "CVE-2026-9130",
+      "fixed_versions": [
+        "1.11.0"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7282647",
+      "affected": "1.0.0 – 1.10.3"
+    },
+    {
+      "cve_id": "CVE-2026-9135",
+      "fixed_versions": [
+        "1.10.1"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7278920",
+      "affected": "1.0.0 – 1.10.0"
+    },
+    {
+      "cve_id": "CVE-2026-9138",
+      "fixed_versions": [
+        "1.11.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7285643",
+      "affected": "1.0.0 – 1.11.2"
+    },
+    {
+      "cve_id": "CVE-2026-9186",
+      "fixed_versions": [
+        "1.11.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7285646",
+      "affected": "1.0.0 – 1.11.2"
+    },
+    {
+      "cve_id": "CVE-2026-9196",
+      "fixed_versions": [
+        "1.11.0"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7282646",
+      "affected": "1.0.0 – 1.10.3"
+    },
+    {
+      "cve_id": "CVE-2026-9198",
+      "fixed_versions": [
+        "1.10.1"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7278927",
+      "affected": "1.0.0 – 1.10.0"
+    },
+    {
+      "cve_id": "CVE-2026-9201",
+      "fixed_versions": [
+        "1.11.0"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7282646",
+      "affected": "1.0.0 – 1.10.3"
+    },
+    {
+      "cve_id": "CVE-2026-9202",
+      "fixed_versions": [
+        "1.10.1"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7278929",
+      "affected": "1.0.0 – 1.10.0"
+    },
+    {
+      "cve_id": "CVE-2026-9205",
+      "fixed_versions": [
+        "1.11.0"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7282648",
+      "affected": "1.0.0 – 1.10.3"
+    },
+    {
+      "cve_id": "CVE-2026-9225",
+      "fixed_versions": [
+        "1.11.6"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7286657",
+      "affected": "1.0.0 – 1.11.5"
+    },
+    {
+      "cve_id": "CVE-2026-93443",
+      "fixed_versions": [
+        "1.12.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7290694",
+      "affected": "1.0.0 – 1.12.2"
+    },
+    {
+      "cve_id": "CVE-2026-93445",
+      "fixed_versions": [
+        "1.12.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7290694",
+      "affected": "1.0.0 – 1.12.2"
+    },
+    {
+      "cve_id": "CVE-2026-93447",
+      "fixed_versions": [
+        "1.12.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7290694",
+      "affected": "1.0.0 – 1.12.2"
+    },
+    {
+      "cve_id": "CVE-2026-93448",
+      "fixed_versions": [
+        "1.12.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7290694",
+      "affected": "1.0.0 – 1.12.2"
+    },
+    {
+      "cve_id": "CVE-2026-93449",
+      "fixed_versions": [
+        "1.12.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7290694",
+      "affected": "1.0.0 – 1.12.2"
+    },
+    {
+      "cve_id": "CVE-2026-93674",
+      "fixed_versions": [
+        "1.12.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7290694",
+      "affected": "1.0.0 – 1.12.2"
+    },
+    {
+      "cve_id": "CVE-2026-93675",
+      "fixed_versions": [
+        "1.12.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7290694",
+      "affected": "1.0.0 – 1.12.2"
+    },
+    {
+      "cve_id": "CVE-2026-93677",
+      "fixed_versions": [
+        "1.12.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7290694",
+      "affected": "1.0.0 – 1.12.2"
+    },
+    {
+      "cve_id": "CVE-2026-93678",
+      "fixed_versions": [
+        "1.12.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7290694",
+      "affected": "1.0.0 – 1.12.2"
+    },
+    {
+      "cve_id": "CVE-2026-93679",
+      "fixed_versions": [
+        "1.12.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7290694",
+      "affected": "1.0.0 – 1.12.2"
+    },
+    {
+      "cve_id": "CVE-2026-93680",
+      "fixed_versions": [
+        "1.13.0"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7294467",
+      "affected": "1.0.0 – 1.12.8"
+    },
+    {
+      "cve_id": "CVE-2026-97655",
+      "fixed_versions": [
+        "1.12.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7290694",
+      "affected": "1.0.0 – 1.12.2"
+    },
+    {
+      "cve_id": "CVE-2026-97671",
+      "fixed_versions": [
+        "1.12.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7290694",
+      "affected": "1.0.0 – 1.12.2"
+    },
+    {
+      "cve_id": "CVE-2026-97673",
+      "fixed_versions": [
+        "1.12.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7290694",
+      "affected": "1.0.0 – 1.12.2"
+    },
+    {
+      "cve_id": "CVE-2026-97674",
+      "fixed_versions": [
+        "1.12.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7290694",
+      "affected": "1.0.0 – 1.12.2"
+    },
+    {
+      "cve_id": "CVE-2026-97676",
+      "fixed_versions": [
+        "1.12.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7290694",
+      "affected": "1.0.0 – 1.12.2"
+    },
+    {
+      "cve_id": "CVE-2026-97677",
+      "fixed_versions": [
+        "1.12.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7290694",
+      "affected": "1.0.0 – 1.12.2"
+    },
+    {
+      "cve_id": "CVE-2026-97678",
+      "fixed_versions": [
+        "1.12.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7290694",
+      "affected": "1.0.0 – 1.12.2"
+    },
+    {
+      "cve_id": "CVE-2026-97679",
+      "fixed_versions": [
+        "1.12.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7290694",
+      "affected": "1.0.0 – 1.12.2"
+    },
+    {
+      "cve_id": "CVE-2026-97680",
+      "fixed_versions": [
+        "1.12.3"
+      ],
+      "source_url": "https://www.ibm.com/support/pages/node/7290694",
+      "affected": "1.0.0 – 1.12.2"
+    }
+  ]
+}
